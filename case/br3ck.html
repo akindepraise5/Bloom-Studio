@@ -5,7 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>BR3CK — Logo and identity | Bloom Studio</title>
 <meta name="description" content="A wordmark and a brick-built mark for BR3CK, extended into a black and white identity." />
-<link rel="icon" href="../Logo/Logomark Alone.png" />
+<link rel="icon" href="../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="canonical" href="https://bloomstudiohq.vercel.app/case/br3ck.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Bloom Studio" />
+<meta property="og:url" content="https://bloomstudiohq.vercel.app/case/br3ck.html" />
+<meta property="og:title" content="BR3CK — Logo and identity | Bloom Studio" />
+<meta property="og:description" content="A wordmark and a brick-built mark for BR3CK, extended into a black and white identity." />
+<meta property="og:image" content="https://bloomstudiohq.vercel.app/og/br3ck.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bloomstudiohq.vercel.app/og/br3ck.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
@@ -31,7 +45,7 @@
 <main id="top">
 <article>
   <header class="wrap cs-head">
-    <a class="pill cap cs-back" href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> All work</a>
+    <a class="pill cap cs-back" id="csBack" href="../index.html?cat=brand#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> <span>Branding</span></a>
     <h1 class="cs-title" id="csTitle"><span>BR3CK</span></h1>
     <div class="cs-intro">
       <p class="cs-lede">A wordmark and a mark built from bricks.</p>
@@ -44,6 +58,7 @@
   </header>
 
   <div class="wrap cs-body">
+<figure class="blk rv"><div class="media"><video src="br3ck/motion.mp4" poster="br3ck/motion-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Brand motion"></video></div><figcaption class="cap cap-line">Brand motion</figcaption></figure>
 <section class="blk sec rv"><div class="sec__top"><span class="cap">Logo</span></div><h2>Built one brick at a time</h2><div class="copy"><p>The mark stacks bricks into a solid form, and the 3 in the name echoes the E it replaces. Black and white keep it as solid as the material.</p></div></section>
 <div class="blk pair rv"><figure><div class="media"><img src="br3ck/logo.jpg" alt="The BR3CK wordmark with its brick mark, in black on white." loading="lazy" /></div><figcaption class="cap">Wordmark</figcaption></figure><figure><div class="media"><img src="br3ck/mark.jpg" alt="The BR3CK brick mark alone, in white on black." loading="lazy" /></div><figcaption class="cap">Mark</figcaption></figure></div>
 <figure class="blk rv"><div class="media"><img src="br3ck/clearspace.jpg" alt="The BR3CK wordmark on a grid showing the space kept clear around it." loading="lazy" /></div><figcaption class="cap cap-line">Clear space</figcaption></figure>
@@ -54,13 +69,13 @@
   </div>
 </article>
 
-<a class="next" href="ewave.html" style="background:#5B45E8">
+<a class="next" href="inches.html" style="background:#111111">
   <span class="cap">Next project</span>
   <span class="next__row">
-    <span class="next__t">Ewave</span>
+    <span class="next__t">Inches</span>
     <span class="next__arw" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
   </span>
-  <span class="next__p">I rebuilt a stablecoin product from the ground up and shipped it to real users.</span>
+  <span class="next__p">A logo for a tailoring app, with the E redrawn as a measuring gauge.</span>
 </a>
 
 <section id="contact" class="cs-contact">
@@ -101,6 +116,15 @@
 
 <script>
 {
+/* Back returns to the list the visitor came from (?from=brand), else this project's own category */
+const LBL = { all: 'All work', website: 'Websites', product: 'Product', brand: 'Branding' };
+const from = new URLSearchParams(location.search).get('from');
+if (from && LBL[from]) {
+  const b = document.getElementById('csBack');
+  b.href = '../index.html' + (from === 'all' ? '' : '?cat=' + from) + '#work';
+  b.querySelector('span').textContent = LBL[from];
+  document.querySelectorAll('a.next').forEach(a => { a.href = a.getAttribute('href').split('?')[0] + '?from=' + from; });
+}
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* the title fills the width exactly */
 const t = document.getElementById('csTitle');

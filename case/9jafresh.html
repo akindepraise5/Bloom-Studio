@@ -5,7 +5,21 @@
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>9jaFresh — Brand identity and guidelines | Bloom Studio</title>
 <meta name="description" content="A brand and guidelines for 9jaFresh, which brings Africans in the diaspora closer to home through food." />
-<link rel="icon" href="../Logo/Logomark Alone.png" />
+<link rel="icon" href="../favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="../icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="../icons/apple-touch-icon.png" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="canonical" href="https://bloomstudiohq.vercel.app/case/9jafresh.html" />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="Bloom Studio" />
+<meta property="og:url" content="https://bloomstudiohq.vercel.app/case/9jafresh.html" />
+<meta property="og:title" content="9jaFresh — Brand identity and guidelines | Bloom Studio" />
+<meta property="og:description" content="A brand and guidelines for 9jaFresh, which brings Africans in the diaspora closer to home through food." />
+<meta property="og:image" content="https://bloomstudiohq.vercel.app/og/9jafresh.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bloomstudiohq.vercel.app/og/9jafresh.jpg" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
@@ -31,7 +45,7 @@
 <main id="top">
 <article>
   <header class="wrap cs-head">
-    <a class="pill cap cs-back" href="../index.html#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> All work</a>
+    <a class="pill cap cs-back" id="csBack" href="../index.html?cat=brand#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> <span>Branding</span></a>
     <h1 class="cs-title" id="csTitle"><span>9jaFresh</span></h1>
     <div class="cs-intro">
       <p class="cs-lede">A brand for Africans abroad who miss the taste of home.</p>
@@ -44,6 +58,7 @@
   </header>
 
   <div class="wrap cs-body">
+<figure class="blk rv"><div class="media"><video src="9jafresh/motion.mp4" poster="9jafresh/motion-poster.jpg" muted loop playsinline autoplay preload="metadata" aria-label="Brand motion"></video></div><figcaption class="cap cap-line">Brand motion</figcaption></figure>
 <section class="blk sec rv"><div class="sec__top"><span class="cap">The client</span></div><h2>9jaFresh. Bringing home closer.</h2><div class="copy"><p>Their purpose is to bring Africans in the diaspora closer to home through authentic food, reliable logistics and seamless technology.</p></div></section>
 <section class="blk sec rv"><div class="sec__top"><span class="cap">Brand mark</span></div><h2>Shapes that hold each other</h2><div class="copy"><p>The icon is an abstract picture of access and togetherness. Its interconnected shapes stand for the link between Africans abroad and their roots back home.</p><p>Without any text, it still works on the app icon, the packaging and social media. The wordmark is set in Aeonik for clarity across screens and print.</p></div></section>
 <figure class="blk rv"><div class="media"><img src="9jafresh/pattern.jpg" alt="The 9jaFresh logo in lime on deep green, over a repeat of the mark." loading="lazy" /></div><figcaption class="cap cap-line">The mark and the lockup</figcaption></figure>
@@ -105,6 +120,15 @@
 
 <script>
 {
+/* Back returns to the list the visitor came from (?from=brand), else this project's own category */
+const LBL = { all: 'All work', website: 'Websites', product: 'Product', brand: 'Branding' };
+const from = new URLSearchParams(location.search).get('from');
+if (from && LBL[from]) {
+  const b = document.getElementById('csBack');
+  b.href = '../index.html' + (from === 'all' ? '' : '?cat=' + from) + '#work';
+  b.querySelector('span').textContent = LBL[from];
+  document.querySelectorAll('a.next').forEach(a => { a.href = a.getAttribute('href').split('?')[0] + '?from=' + from; });
+}
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 /* the title fills the width exactly */
 const t = document.getElementById('csTitle');
