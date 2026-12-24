@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Work | Bloom Studio</title>
+<meta name="description" content="Websites, digital products and brand identities designed and built by Bloom Studio." />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="icons/favicon-32.png" />
+<link rel="apple-touch-icon" href="icons/apple-touch-icon.png" />
+<meta name="theme-color" content="#0B0B0C" />
+<link rel="canonical" href="https://bloomstudiohq.vercel.app/work.html" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Bloom Studio" />
+<meta property="og:url" content="https://bloomstudiohq.vercel.app/work.html" />
+<meta property="og:title" content="Work | Bloom Studio" />
+<meta property="og:description" content="Websites, digital products and brand identities designed and built by Bloom Studio." />
+<meta property="og:image" content="https://bloomstudiohq.vercel.app/og.jpg" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="https://bloomstudiohq.vercel.app/og.jpg" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="css/site.css" />
+</head>
+<body data-page="work">
+
+<header class="nav" id="nav">
+  <div class="wrap nav__in">
+    <nav class="nav__l cap" aria-label="Primary">
+      <a class="pill on" href="work.html" aria-current="page">Work</a>
+      <a class="pill hide-sm" href="index.html#services">Services</a>
+      <a class="pill hide-sm" href="index.html#testimonials">Testimonials</a>
+    </nav>
+    <p class="ticker cap" id="ticker"></p>
+    <div class="nav__r cap">
+      <a class="pill" href="#contact">Contact</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============================================================
+     1. PAGE HEADER
+     ============================================================ -->
+<section class="whead">
+  <div class="wrap">
+    <h1 class="mark" id="mark"><span>Our work</span></h1>
+    <div class="whead__row">
+      <p class="whead__p">Websites, products and brands we have designed and built.</p>
+      <p class="whead__count cap" id="workCount"></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================================================
+     2. WORK
+     ============================================================ -->
+<section class="work" id="work">
+  <div class="wrap">
+    <div class="work__bar cap" role="group" aria-label="Filter projects">
+      <span>Filter</span>
+      <button class="pill on" data-f="all">All</button>
+      <button class="pill" data-f="website">Websites</button>
+      <button class="pill" data-f="product">Product</button>
+      <button class="pill" data-f="brand">Brand</button>
+    </div>
+    <div class="grid" id="grid"></div>
+  </div>
+</section>
+
+
+
+<!-- ============================================================
+     2. CONTACT
+     ============================================================ -->
+<section id="contact">
+  <a class="cta" href="mailto:bloomstudiohq1@gmail.com">
+    <span class="cap">Work with us</span>
+    <span class="cta__row">
+      <span class="cta__t">Get in touch.</span>
+      <span class="cta__arw" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
+    </span>
+    <span class="cta__mail">bloomstudiohq1@gmail.com</span>
+  </a>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot__cols">
+      <div>
+        <h4 class="cap">Get in touch</h4>
+        <ul><li><a href="mailto:bloomstudiohq1@gmail.com">Start a project</a></li><li><a href="mailto:bloomstudiohq1@gmail.com">bloomstudiohq1@gmail.com</a></li></ul>
+      </div>
+      <div>
+        <h4 class="cap">See more</h4>
+        <ul><li><a href="work.html">Work</a></li><li><a href="index.html#services">Services</a></li><li><a href="index.html#testimonials">Testimonials</a></li></ul>
+      </div>
+      <div>
+        <h4 class="cap">Follow along</h4>
+        <ul><li><a href="https://www.linkedin.com/company/146279928/" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://www.instagram.com/bloomstudiohq1/" target="_blank" rel="noopener">Instagram</a></li></ul>
+      </div>
+    </div>
+    <div class="foot__bottom cap">
+      <img class="foot__logo" src="Logo/Horizontal Orientation Black.png" alt="Bloom Studio" loading="lazy" />
+      <span>&copy; 2026 Bloom Studio</span>
+      <a href="#top">Back to top</a>
+    </div>
+  </div>
+</footer>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script>
+{
+/* ================================================================
+   CONTENT — everything editable lives here
+   ================================================================ */
+const SITE = {
+  /* short true lines that rotate in the nav */
+  ticker: [
+    'Ewave beta: $100K+ processed',
+    'MindWell: usability score of 87.7',
+    'New website: VO Photography'
+  ],
+
+  /* tags = which filters a project shows under; bg = its colour in the showreel;
+     featured = shown in Selected work on the home page (all show on work.html) */
+  projects: [
+    { name: 'Ewave', featured: true, line: 'A stablecoin wallet, from redesign to a live beta moving real money.',
+      tags: ['product'], src: 'work/ewave.jpg', bg: '#5B45E8', url: 'case/ewave.html' },
+    { name: 'VO Photography', featured: true, line: 'A premium website for a wedding and portrait photographer.',
+      tags: ['website'], src: 'work/vo-photography.jpg', bg: '#8A6844', url: 'https://vop.studio/' },
+    { name: 'Aurevia', line: 'An adviser workspace for French wealth managers. Concept.',
+      tags: ['product'], src: 'work/aurevia.jpg', bg: '#1B1B1D', url: 'case/aurevia.html' },
+    { name: 'MindWell', line: 'A private AI wellness companion for students, researched and built solo.',
+      tags: ['product'], src: 'work/mindwell.jpg', bg: '#C9BBA4', url: 'case/mindwell.html' },
+    { name: 'Snaplii', line: 'A homepage redesign that puts the savings up front. Concept.',
+      tags: ['website'], src: 'work/snaplii.jpg', bg: '#2550F4', url: 'https://snaplii-redesign.vercel.app/' },
+    { name: 'Wealthcome', line: 'Adviser tools brought into one clear story, in French and English. Concept.',
+      tags: ['website'], src: 'work/wealthcome.jpg', bg: '#0F2C66', url: 'https://wealthcome-phase-two.vercel.app/?lang=en' },
+    { name: 'SwiftConnect', line: 'One fintech product for vendors and everyday users.',
+      tags: ['product', 'website'], src: 'work/swiftconnect.jpg', bg: '#23302A', url: 'case/swiftconnect.html' },
+    { name: 'WashHub', line: 'On-demand laundry, from a single scan to your doorstep.',
+      tags: ['product'], src: 'work/washhub.jpg', bg: '#DADCE0', url: 'case/washhub.html' },
+    { name: '9jaFresh', featured: true, line: 'A brand and guidelines that bring Africans abroad closer to home.',
+      tags: ['brand'], src: 'work/9jafresh.jpg', bg: '#104229', url: 'case/9jafresh.html' },
+    { name: 'Charissa', featured: true, line: 'A fashion label whose mark is half butterfly, half flower.',
+      tags: ['brand'], src: 'work/charissa.jpg', bg: '#5C0E0A', url: 'case/charissa.html' },
+    { name: 'Inches', line: 'A tailoring app logo with the E redrawn as a measuring gauge.',
+      tags: ['brand'], src: 'work/inches.jpg', bg: '#111111', url: 'case/inches.html' },
+    { name: 'Coker Grillz', line: 'A fire-led identity, menus and flyers for a grill kitchen.',
+      tags: ['brand'], src: 'work/coker.jpg', bg: '#C7020C', url: 'case/coker.html' },
+    { name: 'BR3CK', line: 'A wordmark and a mark built from bricks.',
+      tags: ['brand'], src: 'work/br3ck.jpg', bg: '#0B0B0B', url: 'case/br3ck.html' }
+  ],
+
+  services: [
+    { name: 'Website Redesign', title: 'Your website should be your best salesperson.',
+      desc: 'We turn an outdated website into one that explains what you do in seconds and makes people want to get in touch.' },
+    { name: 'Product Design', title: 'Products people understand on the first try.',
+      desc: 'Web and mobile apps that are clear to use, from first idea to a product people come back to.' },
+    { name: 'Landing Pages', title: 'One page, one job, done well.',
+      desc: 'Focused pages for a launch, a campaign or an offer, designed to turn visits into sign-ups.' },
+    { name: 'Design Engineering', title: 'What you approve is what goes live.',
+      desc: 'We build what we design, so the live site looks and moves the way it did in the design.' },
+    { name: 'Brand', title: 'Look like the same company everywhere.',
+      desc: 'A visual identity that stays consistent across your website, product, decks and social.' }
+  ],
+
+  /* real testimonials, one sentence each, word for word */
+  quotes: [
+    { text: 'He was able to take complex fintech and stablecoin concepts and turn them into clear, intuitive user experiences.',
+      who: 'Oluwajuwon Yakubu', role: 'Co-Founder / CEO, Ewave' },
+    { text: 'The interface was clean, easy to understand, and well structured, making it simple for users to navigate the app without confusion.',
+      who: 'Olaoluwa Abiola', role: 'Founder, SwiftConnect' },
+    { text: 'Praise approaches problems with depth and originality, grounding his ideas in thorough research and articulating his decisions with clarity and confidence.',
+      who: 'Emmanuel (Olu) Adekuoroye', role: 'Product Manager, Sycamore.NG' },
+    { text: 'We have worked together and I can attest to his ability to solve problems, ask quality questions and provide progressive perspectives to problems from a designers angle.',
+      who: 'Timothy Ayodele', role: 'Founder, Reni Technologies Ltd.' }
+  ]
+};
+
+const esc = (v) => String(v).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const $ = (id) => document.getElementById(id);
+const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+const ARROW = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 9 3M4 3h5v5"/></svg>';
+const PLUS = '<svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 1v10M1 6h10"/></svg>';
+const LABEL = { website: 'Website', product: 'Product', brand: 'Brand' };
+const PAGE = document.body.dataset.page || 'home';
+const LIST = PAGE === 'work' ? SITE.projects : SITE.projects.filter(p => p.featured);
+const on = (id, fn) => { const el = $(id); if (el) fn(el); };
+const ext = (u) => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
+
+/* ================================================================
+   RENDER
+   ================================================================ */
+on('ticker', el => el.innerHTML = SITE.ticker.map((t, i) => `<span class="${i === 0 ? 'on' : ''}">${esc(t)}</span>`).join(''));
+
+$('slides') && ($('slides').innerHTML = SITE.projects.map((p, i) =>
+  `<div class="slide${i === 0 ? ' on' : ''}"><img src="${esc(p.src)}" alt="${esc(p.name)} project" ${i > 1 ? 'loading="lazy"' : ''} /></div>`).join(''));
+
+$('grid').innerHTML = LIST.map(p => `
+  <a class="pj" href="${esc(p.url)}"${ext(p.url)} data-tags="${esc(p.tags.join(' '))}">
+    <div class="pj__m"><img src="${esc(p.src)}" alt="${esc(p.name)} project" loading="lazy" /><span class="pj__go" aria-hidden="true">${ARROW}</span></div>
+    <h3>${esc(p.name)}</h3>
+    <p>${esc(p.line)}</p>
+    <div class="cap">${p.tags.map(t => '#' + esc(LABEL[t])).join('&nbsp;&nbsp;')}</div>
+  </a>`).join('');
+on('workN', el => el.textContent = SITE.projects.length);
+on('workCount', el => el.textContent = SITE.projects.length + ' projects');
+
+$('acc') && ($('acc').innerHTML = SITE.services.map((s, i) => `
+  <li class="${i === 0 ? 'open' : ''}">
+    <button aria-expanded="${i === 0}" aria-controls="acc-${i}"><h3>${esc(s.name)}</h3><span class="ico" aria-hidden="true">${PLUS}</span></button>
+    <div class="acc__p" id="acc-${i}"><div class="acc__in"><div class="acc__body">
+      <h4>${esc(s.title)}</h4>
+      <p>${esc(s.desc)}</p>
+    </div></div></div>
+  </li>`).join(''));
+
+$('quotes') && ($('quotes').innerHTML = SITE.quotes.map(q => `
+  <figure class="q">
+    <blockquote>&ldquo;${esc(q.text)}&rdquo;</blockquote>
+    <figcaption><b>${esc(q.who)}</b><span class="cap">${esc(q.role)}</span></figcaption>
+  </figure>`).join(''));
+
+/* statement: split into words so they can light up one by one */
+const lede = $('lede');
+if (lede) lede.innerHTML = lede.textContent.trim().split(/\s+/).map(w => `<span class="w">${esc(w)}</span>`).join(' ');
+const words = lede ? [...lede.querySelectorAll('.w')] : [];
+
+/* ================================================================
+   BEHAVIOUR (works without the animation library)
+   ================================================================ */
+
+/* the wordmark fills the width exactly */
+const mark = $('mark');
+const fitMark = () => {
+  if (!mark) return;
+  const span = mark.firstElementChild;
+  mark.style.fontSize = '100px';
+  const w = span.getBoundingClientRect().width;
+  if (w) mark.style.fontSize = (100 * mark.clientWidth / w * 0.995) + 'px';
+};
+fitMark();
+if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitMark);
+window.addEventListener('resize', fitMark);
+
+/* nav ticker */
+const tick = $('ticker') ? [...$('ticker').children] : [];
+let ti = 0;
+if (!reduced && tick.length > 1) setInterval(() => {
+  const prev = tick[ti];
+  prev.classList.remove('on');
+  prev.classList.add('out');
+  setTimeout(() => prev.classList.remove('out'), 600);
+  ti = (ti + 1) % tick.length;
+  tick[ti].classList.add('on');
+}, 3400);
+
+/* showreel: the colour field changes with each project */
+if ($('reel')) {
+const reel = $('reel');
+const slides = [...$('slides').children];
+const reelName = $('reelName');
+let si = 0, playing = !reduced, timer = null;
+const show = (i) => {
+  slides[si].classList.remove('on');
+  si = i;
+  slides[si].classList.add('on');
+  const p = SITE.projects[si];
+  reel.style.backgroundColor = p.bg;
+  reelName.innerHTML = `<b>${esc(p.name)}</b> ${p.tags.map(t => esc(LABEL[t])).join(' &middot; ')}`;
+  reelName.href = p.url;
+  if (/^https?:/.test(p.url)) { reelName.target = '_blank'; reelName.rel = 'noopener'; }
+  else { reelName.removeAttribute('target'); reelName.removeAttribute('rel'); }
+};
+const run = () => { clearInterval(timer); if (playing) timer = setInterval(() => show((si + 1) % slides.length), 3600); };
+show(0);
+run();
+const playBtn = $('play');
+const playIco = $('playIco');
+playBtn.addEventListener('click', () => {
+  playing = !playing;
+  playBtn.setAttribute('aria-label', playing ? 'Pause slideshow' : 'Play slideshow');
+  playIco.innerHTML = playing
+    ? '<rect x="2" y="1.5" width="2.6" height="9" rx=".6"/><rect x="7.4" y="1.5" width="2.6" height="9" rx=".6"/>'
+    : '<path d="M3 1.6v8.8a.6.6 0 0 0 .9.5l7.2-4.4a.6.6 0 0 0 0-1L3.9 1.1a.6.6 0 0 0-.9.5z"/>';
+  run();
+});
+}
+
+/* work filters */
+const pills = [...document.querySelectorAll('.work__bar .pill')];
+const cards = [...document.querySelectorAll('.pj')];
+/* the chosen filter is kept in the address (?cat=brand), so Back from a project returns to it */
+let current = 'all';
+const setFilter = (f, push) => {
+  if (!pills.some(x => x.dataset.f === f)) f = 'all';
+  current = f;
+  pills.forEach(x => x.classList.toggle('on', x.dataset.f === f));
+  cards.forEach(c => c.classList.toggle('hide', f !== 'all' && !c.dataset.tags.split(' ').includes(f)));
+  if (push) {
+    const u = new URL(location.href);
+    if (f === 'all') u.searchParams.delete('cat'); else u.searchParams.set('cat', f);
+    history.replaceState(null, '', u.pathname + u.search + u.hash);
+  }
+  if (window.ScrollTrigger) ScrollTrigger.refresh();
+};
+pills.forEach(b => b.addEventListener('click', () => setFilter(b.dataset.f, true)));
+if (pills.length) setFilter(new URLSearchParams(location.search).get('cat') || 'all', false);
+/* project pages learn which list the visitor came from */
+cards.forEach(c => c.addEventListener('click', () => {
+  const href = c.getAttribute('href');
+  const from = PAGE === 'home' ? 'home' : current;
+  if (/^case\//.test(href)) c.setAttribute('href', href.split('?')[0] + '?from=' + from);
+}));
+
+/* services accordion, one open at a time */
+const items = [...document.querySelectorAll('.acc li')];
+items.forEach(li => li.querySelector('button').addEventListener('click', () => {
+  const open = !li.classList.contains('open');
+  items.forEach(o => { o.classList.remove('open'); o.querySelector('button').setAttribute('aria-expanded', 'false'); });
+  if (open) { li.classList.add('open'); li.querySelector('button').setAttribute('aria-expanded', 'true'); }
+}));
+
+/* ================================================================
+   MOTION
+   ================================================================ */
+if (reduced || !(window.gsap && window.ScrollTrigger)) {
+  words.forEach(w => w.classList.add('lit'));
+} else {
+  gsap.registerPlugin(ScrollTrigger);
+
+  let lenis = null;
+  if (window.Lenis) {
+    lenis = new Lenis({ duration: 1.05, smoothWheel: true });
+    lenis.on('scroll', ScrollTrigger.update);
+    gsap.ticker.add(t => lenis.raf(t * 1000));
+    gsap.ticker.lagSmoothing(0);
+  }
+  document.querySelectorAll('a[href^="#"]').forEach(a => a.addEventListener('click', e => {
+    const id = a.getAttribute('href');
+    if (id === '#') return;
+    const target = id === '#top' ? document.body : document.querySelector(id);
+    if (!target) return;
+    e.preventDefault();
+    if (lenis) lenis.scrollTo(target, { offset: -56, duration: 1.3 });
+    else target.scrollIntoView({ behavior: 'smooth' });
+  }));
+
+  /* the wordmark rises in, then the reel */
+  if (mark) gsap.from('.mark span', { yPercent: 100, duration: 1.2, ease: 'expo.out', delay: 0.1 });
+  if ($('reel')) gsap.from('.reel', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', delay: 0.25 });
+
+  /* the statement lights up word by word as you scroll */
+  if (lede) ScrollTrigger.create({
+    trigger: lede, start: 'top 80%', end: 'bottom 45%', scrub: true,
+    onUpdate: s => {
+      const n = Math.round(s.progress * words.length);
+      words.forEach((w, i) => w.classList.toggle('lit', i < n));
+    }
+  });
+
+  /* project images wipe open as they come in */
+  gsap.utils.toArray('.pj__m').forEach((m, i) => {
+    gsap.fromTo(m, { clipPath: 'inset(100% 0% 0% 0% round 24px)' }, {
+      clipPath: 'inset(0% 0% 0% 0% round 24px)', duration: 1.1, ease: 'expo.out', delay: (i % 4) * 0.08,
+      scrollTrigger: { trigger: m, start: 'top 92%' }
+    });
+  });
+
+  /* quotes and big lines ease up */
+  gsap.utils.toArray('.q, .svc__head p, .acc li').forEach(el => {
+    gsap.from(el, { y: 30, opacity: 0, duration: 1, ease: 'power3.out', scrollTrigger: { trigger: el, start: 'top 90%' } });
+  });
+  gsap.from('.cta__t', { yPercent: 40, opacity: 0, duration: 1.1, ease: 'expo.out', scrollTrigger: { trigger: '.cta', start: 'top 80%' } });
+
+  window.addEventListener('load', () => ScrollTrigger.refresh());
+}
+}
+</script>
+</body>
+</html>

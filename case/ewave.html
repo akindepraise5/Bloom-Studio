@@ -31,7 +31,7 @@
 <header class="nav" id="nav">
   <div class="wrap nav__in">
     <nav class="nav__l cap" aria-label="Primary">
-      <a class="pill" href="../index.html#work">Work</a>
+      <a class="pill" href="../work.html">Work</a>
       <a class="pill hide-sm" href="../index.html#services">Services</a>
       <a class="pill hide-sm" href="../index.html#testimonials">Testimonials</a>
     </nav>
@@ -45,7 +45,7 @@
 <main id="top">
 <article>
   <header class="wrap cs-head">
-    <a class="pill cap cs-back" id="csBack" href="../index.html?cat=product#work"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> <span>Product</span></a>
+    <a class="pill cap cs-back" id="csBack" href="../work.html?cat=product"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" width="13" height="13"><path d="M14 8H2M7 3 2 8l5 5"/></svg> <span>Product</span></a>
     <h1 class="cs-title" id="csTitle"><span>Ewave</span></h1>
     <div class="cs-intro">
       <p class="cs-lede">I rebuilt a stablecoin product from the ground up and shipped it to real users.</p>
@@ -89,13 +89,13 @@
 </a>
 
 <section id="contact" class="cs-contact">
-  <a class="cta" href="mailto:hello@bloom.studio">
+  <a class="cta" href="mailto:bloomstudiohq1@gmail.com">
     <span class="cap">Work with us</span>
     <span class="cta__row">
       <span class="cta__t">Get in touch.</span>
       <span class="cta__arw" aria-hidden="true"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 8h12M9 3l5 5-5 5"/></svg></span>
     </span>
-    <span class="cta__mail">hello@bloom.studio</span>
+    <span class="cta__mail">bloomstudiohq1@gmail.com</span>
   </a>
 </section>
 </main>
@@ -105,11 +105,11 @@
     <div class="foot__cols">
       <div>
         <h4 class="cap">Get in touch</h4>
-        <ul><li><a href="mailto:hello@bloom.studio">Start a project</a></li><li><a href="mailto:hello@bloom.studio">hello@bloom.studio</a></li></ul>
+        <ul><li><a href="mailto:bloomstudiohq1@gmail.com">Start a project</a></li><li><a href="mailto:bloomstudiohq1@gmail.com">bloomstudiohq1@gmail.com</a></li></ul>
       </div>
       <div>
         <h4 class="cap">See more</h4>
-        <ul><li><a href="../index.html#work">Work</a></li><li><a href="../index.html#services">Services</a></li><li><a href="../index.html#testimonials">Testimonials</a></li></ul>
+        <ul><li><a href="../work.html">Work</a></li><li><a href="../index.html#services">Services</a></li><li><a href="../index.html#testimonials">Testimonials</a></li></ul>
       </div>
       <div>
         <h4 class="cap">Follow along</h4>
@@ -126,12 +126,12 @@
 
 <script>
 {
-/* Back returns to the list the visitor came from (?from=brand), else this project's own category */
-const LBL = { all: 'All work', website: 'Websites', product: 'Product', brand: 'Branding' };
+/* Back returns to where the visitor came from (?from=home or a Work filter), else this project's own category on the Work page */
+const LBL = { home: 'Home', all: 'All work', website: 'Websites', product: 'Product', brand: 'Branding' };
 const from = new URLSearchParams(location.search).get('from');
 if (from && LBL[from]) {
   const b = document.getElementById('csBack');
-  b.href = '../index.html' + (from === 'all' ? '' : '?cat=' + from) + '#work';
+  b.href = from === 'home' ? '../index.html#work' : '../work.html' + (from === 'all' ? '' : '?cat=' + from);
   b.querySelector('span').textContent = LBL[from];
   document.querySelectorAll('a.next').forEach(a => { a.href = a.getAttribute('href').split('?')[0] + '?from=' + from; });
 }
