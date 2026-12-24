@@ -994,7 +994,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
     </div>
     <div class="work__grid" id="workGrid"></div>
     <div style="display:flex;justify-content:center;margin-top:clamp(3rem,6vw,5.5rem)">
-      <a class="btn btn-ghost" href="#contact"><span>View all work <svg class="arw" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 9 3M4 3h5v5"/></svg></span></a>
+      <a class="btn btn-ghost" href="https://praiseakinde.dev/" target="_blank" rel="noopener"><span>View all work <svg class="arw" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9 9 3M4 3h5v5"/></svg></span></a>
     </div>
   </div>
 </section>
@@ -1125,22 +1125,22 @@ const SITE = {
      Swap name / cat / img / alt to change the hero projects. */
   heroProjects: [
     { name: 'EWAVE', cat: 'Fintech — Digital Product Design',
-      img: 'photo-1554469384-e58fac16e23a',
-      alt: 'EWAVE — glass financial towers photographed from below' },
-    { name: 'TEN10', cat: 'Digital / B2B — Website Redesign',
-      img: 'photo-1497215728101-856f4ea42174',
-      alt: 'TEN10 — a modern workspace beside a full-height window' },
-    { name: "MARY'S CROFT", cat: 'Agriculture / B2B — Website Experience',
-      img: 'photo-1500382017468-9049fed747ef',
-      alt: "MARY'S CROFT — open farmland at first light" },
-    { name: 'MINDWELL', cat: 'Health / Technology — Product Design',
-      img: 'photo-1581093588401-fbb62a02f120',
-      alt: 'MINDWELL — a laboratory technician in protective eyewear' }
+      src: 'work/hero/ewave.jpg',
+      alt: 'Ewave stablecoin wallet app — home screen with balance, wallets and recent activity' },
+    { name: 'VO PHOTOGRAPHY', cat: 'Photography Studio — Website Design & Build',
+      src: 'work/hero/vo-photography.jpg',
+      alt: 'VO Photography website — full-screen wedding gallery' },
+    { name: 'AUREVIA', cat: 'Wealthtech — Product Design (concept)',
+      src: 'work/hero/aurevia.jpg',
+      alt: 'Aurevia adviser workspace — priority list of households on a tablet' },
+    { name: 'MINDWELL', cat: 'Health / AI — Product Design',
+      src: 'work/hero/mindwell.jpg',
+      alt: 'MindWell — private AI wellness companion for students on a desktop' }
   ],
 
   /* Quiet proof strip under the hero. The first four align with the
      deck above, so the active project is echoed here. */
-  heroClients: ['EWAVE', 'TEN10', "MARY'S CROFT", 'MINDWELL', 'SWIFTCONNECT'],
+  heroClients: ['EWAVE', 'VO PHOTOGRAPHY', 'AUREVIA', 'MINDWELL', 'SWIFTCONNECT'],
 
   /* Imagery for the closing CTA collage */
   heroImages: [
@@ -1182,25 +1182,41 @@ const SITE = {
     { name: 'Helix Engineering', style: '' }
   ],
 
+  /* Selected work — real projects. src = local image in /work,
+     url = where the card opens (case study or live site). */
   projects: [
-    { name: 'EWAVE', industry: 'Fintech', service: 'Digital Product Design',
-      result: 'A complex platform made legible in a single screen.',
-      img: 'photo-1554469384-e58fac16e23a', ar: '4/3', cls: 'pj--lg' },
-    { name: 'TEN10', industry: 'Business / Digital', service: 'Website Redesign',
-      result: 'Enquiry quality up; sales conversations start warmer.',
-      img: 'photo-1497215728101-856f4ea42174', ar: '3/4', cls: 'pj--off' },
-    { name: "MARY'S CROFT", industry: 'Agriculture / B2B', service: 'Website Experience',
-      result: 'A 40-year-old supplier that now reads as the category leader.',
-      img: 'photo-1500382017468-9049fed747ef', ar: '16/10', cls: 'pj--wide' },
-    { name: 'HALVARD', industry: 'Renewable Energy', service: 'Brand & Visual System',
-      result: 'One identity across tender documents, site and sales decks.',
-      img: 'photo-1587293852726-70cdb56c2866', ar: '3/4', cls: 'pj--tall' },
-    { name: 'NORTHRIDGE', industry: 'Manufacturing', service: 'Website & Growth Design',
-      result: 'Thirty years of precision, finally visible in ten seconds.',
-      img: 'photo-1567789884554-0b844b597180', ar: '4/3', cls: 'pj--sm' },
-    { name: 'CALDER & VOSS', industry: 'Legal / Compliance', service: 'Digital Experience',
-      result: 'Authority communicated without a word of jargon.',
-      img: 'photo-1524758631624-e2822e304c36', ar: '4/3', cls: 'pj--lg' }
+    { name: 'EWAVE', industry: 'Fintech / Web3', service: 'Digital Product Design',
+      result: '$100K+ processed, 200+ users and 85% returning in the live beta.',
+      src: 'work/ewave.jpg', url: 'https://praiseakinde.dev/work/ewave', cta: 'View case',
+      ar: '4/3', cls: 'pj--lg' },
+    { name: 'VO PHOTOGRAPHY', industry: 'Photography Studio', service: 'Website Design & Build',
+      result: 'Full-screen galleries, clear packages and a booking flow that turns visitors into enquiries.',
+      src: 'work/vo-photography.jpg', url: 'https://vop.studio/', cta: 'Visit site',
+      ar: '3/4', cls: 'pj--off', pos: '48% 50%' },
+    { name: 'AUREVIA', industry: 'Wealthtech / B2B', service: 'Product & Brand · Concept',
+      result: 'An adviser workspace for French wealth managers, in French and English.',
+      src: 'work/aurevia.jpg', url: 'https://praiseakinde.dev/work/aurevia', cta: 'View case',
+      ar: '16/10', cls: 'pj--wide' },
+    { name: 'WASHHUB', industry: 'Consumer Services', service: 'Web App Design',
+      result: 'On-demand laundry, from a single scan to your doorstep.',
+      src: 'work/washhub.jpg', url: 'https://praiseakinde.dev/work/washhub', cta: 'View case',
+      ar: '3/4', cls: 'pj--tall' },
+    { name: 'SNAPLII', industry: 'Fintech / Rewards', service: 'Homepage Redesign · Concept',
+      result: 'Savings shown up front and a clearer rewards story, built to drive app downloads.',
+      src: 'work/snaplii.jpg', url: 'https://snaplii-redesign.vercel.app/', cta: 'Visit site',
+      ar: '4/3', cls: 'pj--sm' },
+    { name: 'MINDWELL', industry: 'Health / AI', service: 'Product Design & Build',
+      result: 'Researched, designed, built and tested solo. SUS score of 87.7.',
+      src: 'work/mindwell.jpg', url: 'https://praiseakinde.dev/work/mindwell', cta: 'View case',
+      ar: '4/3', cls: 'pj--lg' },
+    { name: 'WEALTHCOME', industry: 'Wealth Management', service: 'Website Redesign · Concept',
+      result: 'Adviser tools brought into one clear story, in French and English.',
+      src: 'work/wealthcome.jpg', url: 'https://wealthcome-phase-two.vercel.app/?lang=en', cta: 'Visit site',
+      ar: '16/10', cls: 'pj--lg' },
+    { name: 'SWIFTCONNECT', industry: 'Fintech', service: 'Product Design · Mobile, Web & Landing',
+      result: 'One product for vendors and everyday users, adopted by the founders.',
+      src: 'work/swiftconnect.jpg', url: 'https://praiseakinde.dev/work/swiftconnect', cta: 'View case',
+      ar: '4/3', cls: 'pj--sm' }
   ],
 
   services: [
@@ -1268,10 +1284,10 @@ if (!reduced && window.Lenis) {
 (() => {
   const grid = document.getElementById('workGrid');
   grid.innerHTML = SITE.projects.map((p, i) => `
-    <a class="pj ${p.cls}" href="#contact" data-cursor="View case">
+    <a class="pj ${p.cls}" href="${p.url || '#contact'}"${p.url ? ' target="_blank" rel="noopener"' : ''} data-cursor="${p.cta || 'View case'}">
       <div class="pj__media">
         <span class="pj__idx">${String(i + 1).padStart(2, '0')}</span>
-        <img src="${U(p.img, 1200)}" alt="${p.name} — ${p.industry}" loading="lazy" style="--ar:${p.ar}" />
+        <img src="${p.src || U(p.img, 1200)}" alt="${p.name} — ${p.industry}" loading="lazy" style="--ar:${p.ar}${p.pos ? ';object-position:' + p.pos : ''}" />
       </div>
       <div class="pj__foot">
         <div>
@@ -1444,7 +1460,7 @@ if (!reduced && window.Lenis) {
 
   deck.innerHTML = SITE.heroProjects.map((p, i) => `
     <article class="pcard" data-i="${i}">
-      <img src="${U(p.img, 760)}" alt="${p.alt}" width="700" height="1000"
+      <img src="${p.src || U(p.img, 760)}" alt="${p.alt}" width="700" height="1000"
            loading="${i < 2 ? 'eager' : 'lazy'}" ${i < 2 ? 'fetchpriority="high"' : ''} />
       <span class="pcard__scrim"></span>
       <span class="pcard__veil"></span>
