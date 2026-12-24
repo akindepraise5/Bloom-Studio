@@ -1,0 +1,110 @@
+/* ============================================================
+   BLOOM STUDIO — case study pages
+   Builds on site.css (tokens, nav, pills, buttons, footer).
+   ============================================================ */
+
+/* head */
+.cs-head{padding-top:clamp(1.5rem,3vw,2.5rem)}
+.cs-back{display:inline-flex}
+.cs-title{margin-top:clamp(1.5rem,3vw,2.5rem);font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.84;white-space:nowrap;font-size:12vw;overflow:hidden}
+.cs-title span{display:inline-block}
+.cs-intro{display:grid;gap:clamp(1.5rem,3vw,2.5rem);margin-top:clamp(1.5rem,3vw,2.5rem);padding-top:1rem;border-top:1px solid var(--rule)}
+.cs-lede{font-family:var(--serif);font-size:clamp(1.8rem,3.4vw,3.2rem);line-height:1.06;max-width:24ch}
+.cs-facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.2rem 1.5rem;align-content:start}
+.cs-facts dt{color:var(--mute)}
+.cs-facts dd{margin:.25rem 0 0;font-size:15px;line-height:1.45}
+
+/* hero media on the project's colour */
+.cs-hero{margin-top:clamp(2rem,4vw,3rem);border-radius:var(--r);overflow:hidden;display:grid;place-items:center;padding:clamp(1.5rem,5vw,4.5rem)}
+.cs-hero img{width:min(100%,1180px);border-radius:14px;box-shadow:0 40px 80px -40px rgba(0,0,0,.5)}
+
+/* stats */
+.cs-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:var(--rule);border-block:1px solid var(--rule);margin-top:clamp(3rem,6vw,5rem)}
+.cs-stats div{background:var(--white);padding:clamp(1.2rem,2.4vw,2rem) clamp(.8rem,1.6vw,1.4rem)}
+.cs-stats b{display:block;font-size:clamp(2.4rem,5vw,4.6rem);font-weight:300;letter-spacing:-.05em;line-height:1}
+.cs-stats span{display:block;margin-top:.5rem;color:var(--mute)}
+.cs-note{margin-top:.9rem;color:var(--mute);font-size:14px}
+
+/* body blocks */
+.cs-body{padding-block:clamp(3rem,7vw,6rem) clamp(4rem,9vw,7rem)}
+.blk{margin-top:clamp(3.5rem,8vw,7rem)}
+.blk:first-child{margin-top:0}
+.sec{display:grid;gap:1.2rem;padding-top:1rem;border-top:1px solid var(--rule)}
+.sec__top{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap}
+.sec h2{font-family:var(--serif);font-weight:400;font-size:clamp(2.1rem,4.4vw,4.2rem);line-height:1.02;letter-spacing:-.01em;max-width:20ch}
+.sec .copy{display:grid;gap:1rem;max-width:40rem;font-size:clamp(16px,1.25vw,18px);color:rgba(11,11,12,.78)}
+.status{display:inline-flex;align-items:center;gap:.45em;height:26px;padding-inline:10px;border-radius:100px;background:var(--grey)}
+.status::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--ink)}
+.status--live::before{background:#1BAE5B}
+.status--dev::before{background:#E8A33B}
+
+.feat{display:grid;gap:clamp(1rem,2.4vw,2rem);align-items:start}
+.feat__txt h3{font-size:clamp(1.3rem,2vw,1.75rem);font-weight:500;letter-spacing:-.02em;line-height:1.15}
+.feat__txt p{margin-top:.6rem;color:var(--mute);max-width:34rem}
+
+.media{border-radius:var(--r);overflow:hidden;background:var(--grey)}
+.media img,.media video{width:100%;height:auto;display:block}
+.cap-line{margin-top:.7rem;color:var(--mute)}
+
+.strip{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:.6rem;scrollbar-width:thin}
+.strip figure{flex:0 0 min(78%,760px);scroll-snap-align:start}
+.strip img{border-radius:16px;width:100%}
+.strip__nav{display:flex;gap:8px;margin-top:.6rem}
+.strip__nav button{width:38px;height:38px;border-radius:50%;background:var(--grey);display:grid;place-items:center;transition:background .3s}
+.strip__nav button:hover{background:var(--ink);color:#fff}
+.strip__nav svg{width:12px;height:12px}
+
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.pair figure .cap{margin-top:.6rem;color:var(--mute)}
+
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--rule);border-block:1px solid var(--rule)}
+.trio div{background:var(--white);padding:1.4rem 1.2rem 1.6rem}
+.trio h4{color:var(--mute)}
+.trio p{margin-top:.6rem;font-size:17px;line-height:1.45}
+
+.pull{text-align:center;font-family:var(--serif);font-size:clamp(2.2rem,4.8vw,4.6rem);line-height:1.04;max-width:22ch;margin-inline:auto}
+.pull em{display:block;color:var(--mute);font-style:italic}
+
+.bul{display:grid;gap:0;max-width:44rem;border-top:1px solid var(--rule)}
+.bul li{padding-block:.85rem;border-bottom:1px solid var(--rule);display:flex;gap:.9rem;font-size:17px}
+.bul li::before{content:'';flex:none;width:7px;height:7px;margin-top:.62em;border-radius:50%;background:var(--violet)}
+
+.links{display:flex;gap:10px;flex-wrap:wrap}
+.links .btn--ghost{background:var(--grey);color:var(--ink)}
+.links .btn--ghost:hover{background:var(--ink);color:#fff}
+
+/* next project */
+.next{display:block;margin-inline:clamp(.5rem,1vw,.75rem);border-radius:var(--r);color:#fff;padding:clamp(1.6rem,3.5vw,2.8rem) clamp(1.2rem,3vw,2.5rem);overflow:hidden;position:relative}
+.next .cap{color:rgba(255,255,255,.7)}
+.next__row{display:flex;justify-content:space-between;align-items:flex-end;gap:1.5rem;margin-top:clamp(3rem,9vw,7rem)}
+.next__t{font-stretch:125%;font-weight:900;text-transform:uppercase;letter-spacing:-.035em;line-height:.85;font-size:clamp(2.6rem,9vw,9rem)}
+.next__arw{flex:none;width:clamp(52px,7vw,96px);height:clamp(52px,7vw,96px);border-radius:50%;background:#fff;color:var(--ink);display:grid;place-items:center;transition:transform .5s var(--ease)}
+.next__arw svg{width:34%;height:34%}
+.next:hover .next__arw{transform:translateX(8px)}
+.next__p{margin-top:.8rem;color:rgba(255,255,255,.8);max-width:36rem}
+
+.cs-contact{padding-block:clamp(.75rem,1.5vw,1rem) 0}
+
+/* reveal */
+.js .rv{opacity:0;transform:translateY(26px);transition:opacity .9s var(--ease),transform .9s var(--ease)}
+.js .rv.in{opacity:1;transform:none}
+
+@media (min-width:900px){
+  .cs-intro{grid-template-columns:1.4fr 1fr}
+  .feat{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr)}
+  .feat__txt{position:sticky;top:76px}
+  .sec{grid-template-columns:minmax(0,1fr) minmax(0,2.2fr);column-gap:clamp(1.5rem,3vw,3rem)}
+  .sec__top{align-self:start;grid-row:span 2}
+}
+@media (max-width:760px){
+  .cs-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .trio{grid-template-columns:minmax(0,1fr)}
+  .cs-facts{grid-template-columns:minmax(0,1fr)}
+  .strip figure{flex-basis:88%}
+}
+@media (max-width:520px){
+  .pair{grid-template-columns:minmax(0,1fr)}
+}
+@media (prefers-reduced-motion:reduce){
+  .js .rv{opacity:1;transform:none}
+}
