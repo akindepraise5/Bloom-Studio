@@ -302,150 +302,6 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 .sec-head__t{max-width:20ch}
 
 /* ============================================================
-   BRAND STATEMENT
-   ============================================================ */
-.statement{background:var(--ink);color:var(--tx-light);padding-block:clamp(7rem,15vw,15rem);position:relative;overflow:hidden}
-.statement__glow{position:absolute;left:-10%;bottom:-30%;width:min(90vw,900px);aspect-ratio:1;border-radius:50%;background:radial-gradient(circle,rgba(106,88,253,.16),transparent 68%);pointer-events:none}
-.statement h2{font-size:var(--fs-mega);line-height:.96;letter-spacing:-.042em;font-weight:500;max-width:15ch}
-.statement h2 .em{color:var(--lav)}
-.statement__grid{display:grid;grid-template-columns:1fr;gap:clamp(2.5rem,5vw,4.5rem);position:relative;z-index:2}
-.statement__aside{display:grid;grid-template-columns:1fr;gap:1.6rem;max-width:46ch;margin-left:auto}
-
-/* ============================================================
-   PROBLEM — split editorial
-   ============================================================ */
-.problem{background:var(--paper);padding-block:var(--sec-y)}
-.problem__grid{display:grid;grid-template-columns:1fr;gap:clamp(2.5rem,5vw,5rem);align-items:start}
-.problem__media{position:relative;border-radius:var(--r-panel);overflow:hidden;aspect-ratio:4/5}
-.problem__media img{width:100%;height:100%;object-fit:cover;transform:scale(1.16);will-change:transform}
-.problem__media::after{content:'';position:absolute;inset:0;background:linear-gradient(200deg,rgba(8,7,15,.06),rgba(8,7,15,.44))}
-.problem__tag{position:absolute;left:1.1rem;bottom:1.1rem;z-index:2;display:flex;gap:.4rem;flex-wrap:wrap}
-.chip{display:inline-flex;align-items:center;height:2.1em;padding-inline:.85em;border-radius:var(--r-pill);font-size:var(--fs-meta);font-weight:500;letter-spacing:-.005em;background:rgba(255,255,255,.14);color:#fff;backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border:1px solid rgba(255,255,255,.16)}
-.problem__list{border-top:1px solid var(--line)}
-.problem__list li{border-bottom:1px solid var(--line);padding-block:clamp(1.1rem,2.1vw,1.7rem);font-size:clamp(1.25rem,2.3vw,2.05rem);line-height:1.18;letter-spacing:-.028em;font-weight:500;display:flex;gap:1.1rem;align-items:baseline}
-.problem__list li .n{font-size:var(--fs-meta);font-weight:500;color:var(--tx-dark-faint);flex:none;letter-spacing:.1em;transform:translateY(-.15em)}
-.problem__list li.is-turn{color:var(--violet)}
-.problem__list li.is-turn .n{color:var(--violet)}
-
-/* ============================================================
-   TRUST MARQUEE
-   ============================================================ */
-.trust{background:var(--white);padding-block:clamp(3.5rem,7vw,6.5rem);overflow:hidden}
-.trust__meta{display:flex;justify-content:space-between;gap:2rem;flex-wrap:wrap;margin-bottom:clamp(2rem,3.5vw,3rem)}
-.marquee{position:relative;overflow:hidden;-webkit-mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-image:linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent)}
-.marquee__track{display:flex;width:max-content;gap:clamp(2.5rem,5.5vw,5.5rem);align-items:center;will-change:transform}
-.mk{font-size:clamp(1.05rem,1.9vw,1.6rem);font-weight:600;letter-spacing:-.03em;color:var(--tx-dark);opacity:.26;white-space:nowrap;transition:opacity var(--d-fast) var(--ease),color var(--d-fast) var(--ease);cursor:default}
-.mk:hover{opacity:1;color:var(--violet)}
-.mk.serif{font-family:var(--font-serif);font-weight:500;letter-spacing:0}
-.mk.wide{letter-spacing:.24em;font-size:clamp(.8rem,1.2vw,1rem);text-transform:uppercase;font-weight:500}
-
-/* ============================================================
-   OFFER — sticky stacking dark cards
-   ============================================================ */
-.offer{background:var(--paper);padding-block:var(--sec-y) }
-.offer__head h2{max-width:18ch}
-.stack{position:relative}
-.ocard{position:sticky;top:calc(50svh - min(30svh,300px));background:var(--ink);color:var(--tx-light);border-radius:var(--r-panel);overflow:hidden;display:grid;grid-template-columns:1fr;min-height:min(72svh,620px);margin-bottom:clamp(1rem,2vw,1.6rem);box-shadow:0 -20px 60px -30px rgba(8,7,15,.5);will-change:transform}
-.ocard__body{padding:clamp(1.6rem,3.2vw,3.2rem);display:flex;flex-direction:column;justify-content:space-between;gap:2.5rem;min-height:inherit}
-.ocard__num{font-family:var(--font-serif);font-size:clamp(1.4rem,2.4vw,2.1rem);font-weight:500;color:var(--lav);line-height:1}
-.ocard h3{font-size:clamp(1.75rem,3.3vw,3.15rem);line-height:1.03;letter-spacing:-.035em;font-weight:500;max-width:16ch}
-.ocard p{color:var(--tx-light-mute);max-width:44ch;margin-top:1rem;font-size:var(--fs-lead);line-height:1.5}
-.ocard__foot{display:flex;align-items:center;justify-content:space-between;gap:1.5rem;flex-wrap:wrap;border-top:1px solid var(--line-d-soft);padding-top:1.3rem}
-.ocard__tags{display:flex;gap:.4rem;flex-wrap:wrap}
-.ocard__media{position:relative;overflow:hidden;min-height:230px}
-.ocard__media img{width:100%;height:100%;object-fit:cover;transform:scale(1.14);will-change:transform}
-.ocard__media::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,7,15,.18),rgba(8,7,15,.5))}
-
-/* ============================================================
-   APPROACH — editorial timeline
-   ============================================================ */
-.approach{background:var(--ink);color:var(--tx-light);padding-block:var(--sec-y);position:relative;overflow:hidden}
-.approach__grid{display:grid;grid-template-columns:1fr;gap:clamp(2.5rem,5vw,5rem);align-items:start}
-.approach__sticky{position:relative}
-.approach h2{max-width:12ch}
-.approach h2 .em{color:var(--lav)}
-.approach__prog{margin-top:2.2rem;display:none;gap:.9rem;flex-direction:column}
-.approach__prog li{display:flex;align-items:center;gap:.9rem;font-size:var(--fs-meta);letter-spacing:.14em;text-transform:uppercase;color:var(--tx-light-faint);transition:color .5s var(--ease)}
-.approach__prog li .ln{display:block;width:34px;height:1px;background:currentColor;opacity:.5;transition:width .6s var(--ease),opacity .5s}
-.approach__prog li.on{color:var(--lav)}
-.approach__prog li.on .ln{width:58px;opacity:1}
-
-.steps{display:grid;gap:clamp(1rem,1.8vw,1.6rem)}
-.step{border:1px solid var(--line-d-soft);border-radius:var(--r-card);padding:clamp(1.4rem,2.6vw,2.4rem);display:grid;grid-template-columns:auto 1fr;gap:clamp(1.2rem,2.4vw,2.4rem);align-items:start;background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,0));transition:border-color .6s var(--ease),background .6s var(--ease),transform .6s var(--ease)}
-.step.on{border-color:rgba(196,183,253,.4);background:linear-gradient(180deg,rgba(106,88,253,.12),rgba(255,255,255,.01))}
-.step__n{font-family:var(--font-serif);font-size:clamp(1.5rem,2.8vw,2.4rem);line-height:1;font-weight:500;color:var(--tx-light-faint);transition:color .6s var(--ease)}
-.step.on .step__n{color:var(--lav)}
-.step h3{font-size:clamp(1.35rem,2.2vw,1.95rem);letter-spacing:-.03em;line-height:1.1;font-weight:500}
-.step p{color:var(--tx-light-mute);margin-top:.6rem;max-width:48ch}
-.step__meta{margin-top:1rem;display:flex;gap:.4rem;flex-wrap:wrap}
-
-/* ============================================================
-   BEFORE / AFTER — draggable reveal
-   ============================================================ */
-.ba{background:var(--paper-2);padding-block:var(--sec-y)}
-.ba__stage{position:relative;border-radius:var(--r-panel);overflow:hidden;aspect-ratio:16/10;background:var(--white);touch-action:pan-y;cursor:ew-resize;user-select:none;-webkit-user-select:none;box-shadow:0 40px 90px -50px rgba(8,7,15,.5)}
-.ba__side{position:absolute;inset:0;overflow:hidden}
-.ba__after{clip-path:inset(0 0 0 var(--split,50%))}
-.ba__label{position:absolute;bottom:1rem;z-index:6;font-size:var(--fs-meta);text-transform:uppercase;letter-spacing:.16em;font-weight:500;padding:.5em .9em;border-radius:var(--r-pill);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px)}
-.ba__label--b{left:1rem;background:rgba(8,7,15,.1);color:rgba(8,7,15,.66)}
-.ba__label--a{right:1rem;background:rgba(196,183,253,.18);color:var(--lav)}
-.ba__handle{position:absolute;top:0;bottom:0;left:var(--split,50%);width:2px;background:var(--white);z-index:7;transform:translateX(-1px);box-shadow:0 0 0 1px rgba(8,7,15,.08)}
-.ba__grip{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:54px;height:54px;border-radius:50%;background:var(--white);display:grid;place-items:center;box-shadow:0 12px 34px -10px rgba(8,7,15,.42);transition:transform .3s var(--ease)}
-.ba__stage:hover .ba__grip{transform:translate(-50%,-50%) scale(1.08)}
-.ba__grip svg{width:20px;height:20px;color:var(--ink)}
-.ba__note{display:flex;gap:2.5rem;flex-wrap:wrap;margin-top:1.6rem}
-.ba__note ul{display:grid;gap:.35rem}
-.ba__note li{font-size:var(--fs-meta);color:var(--tx-dark-mute);display:flex;gap:.55em;align-items:center}
-.ba__note li::before{content:'';width:4px;height:4px;border-radius:50%;background:currentColor;flex:none}
-.ba__note .good li{color:var(--violet-deep)}
-
-/* --- fake site mockups (pure CSS, no images needed) --- */
-.mock{position:absolute;inset:0;padding:clamp(.8rem,1.7vw,1.7rem);font-size:clamp(6px,.78vw,11px);line-height:1.4;overflow:hidden}
-/* BEFORE: dated corporate site */
-.mock--old{background:#fff;font-family:'Times New Roman',Times,serif;color:#111}
-.mock--old .m-top{display:flex;justify-content:space-between;align-items:center;border-bottom:2px solid #123a7a;padding-bottom:.5em}
-.mock--old .m-logo{font-weight:700;font-size:1.9em;color:#123a7a;letter-spacing:-.01em}
-.mock--old .m-nav{display:flex;gap:.9em;font-size:1em;color:#0645AD;text-decoration:underline}
-.mock--old .m-band{margin-top:.7em;height:14%;border:1px solid #999;background:linear-gradient(90deg,#123a7a,#3f7fd0 40%,#8ab6e8 70%,#c9dcf2);display:grid;place-items:center;color:#fff;font-size:1.7em;font-weight:700;text-shadow:1px 1px 1px rgba(0,0,0,.5);text-align:center;padding-inline:.5em}
-.mock--old .m-cols{display:grid;grid-template-columns:1.35fr 1fr;gap:.8em;margin-top:.7em}
-.mock--old .m-h{font-size:1.5em;font-weight:700;color:#123a7a;margin-bottom:.25em}
-.mock--old .m-p{font-size:1em;color:#333}
-.mock--old .m-p span{display:block;height:.62em;background:#d8d8d8;margin-bottom:.34em;border-radius:1px}
-.mock--old .m-p span:nth-child(2){width:94%}.mock--old .m-p span:nth-child(3){width:88%}
-.mock--old .m-p span:nth-child(4){width:97%}.mock--old .m-p span:nth-child(5){width:72%}
-.mock--old .m-box{border:1px solid #aaa;background:#f0f0f0;padding:.5em;font-size:.95em}
-.mock--old .m-img{height:4.6em;background:repeating-linear-gradient(45deg,#c4cfdd,#c4cfdd 6px,#b3c0d2 6px,#b3c0d2 12px);border:1px solid #8fa0b6;display:grid;place-items:center;color:#5a6a80;margin-bottom:.45em}
-.mock--old .m-btn{display:inline-block;margin-top:.5em;padding:.3em .8em;border:1px outset #bbb;background:linear-gradient(#fdfdfd,#dcdcdc);font-family:Arial,sans-serif;font-size:.95em}
-.mock--old .m-strip{margin-top:.7em;display:flex;gap:.4em}
-.mock--old .m-strip i{flex:1;height:2.6em;background:repeating-linear-gradient(45deg,#dcdcdc,#dcdcdc 5px,#cfcfcf 5px,#cfcfcf 10px);border:1px solid #b0b0b0}
-.mock--old .m-foot{margin-top:.7em;border-top:1px solid #ccc;padding-top:.4em;font-size:.9em;color:#666;display:flex;justify-content:space-between}
-
-/* AFTER: Bloom-grade premium interface */
-.mock--new{background:var(--ink);color:var(--tx-light);font-family:var(--font-sans);display:flex;flex-direction:column}
-.mock--new .m-top{display:flex;justify-content:space-between;align-items:center}
-.mock--new .m-logo{font-weight:600;font-size:1.35em;letter-spacing:-.04em}
-.mock--new .m-logo b{color:var(--lav);font-weight:600}
-.mock--new .m-nav{display:flex;gap:1.2em;font-size:.95em;color:var(--tx-light-faint)}
-.mock--new .m-pill{padding:.34em .9em;border-radius:100px;background:var(--violet);color:#fff;font-size:.92em;font-weight:500}
-.mock--new .m-hero{flex:1;min-height:0;display:grid;grid-template-columns:1.05fr .95fr;gap:1.6em;align-items:center;padding-block:1.5em}
-.mock--new .m-hero > *{min-height:0;min-width:0}
-.mock--new .m-eyebrow{font-size:.86em;letter-spacing:.2em;text-transform:uppercase;color:var(--tx-light-faint);margin-bottom:.85em}
-.mock--new .m-h{font-size:3.05em;line-height:.98;letter-spacing:-.045em;font-weight:500}
-.mock--new .m-h em{font-family:var(--font-serif);font-style:italic;color:var(--lav)}
-.mock--new .m-sub{font-size:1.05em;color:var(--tx-light-mute);margin-top:.75em;max-width:26ch;line-height:1.45}
-.mock--new .m-acts{display:flex;gap:.5em;margin-top:1.2em}
-.mock--new .m-ghost{padding:.42em 1em;border-radius:100px;border:1px solid var(--line-d);font-size:.92em}
-.mock--new .m-vis{height:100%;max-height:100%;border-radius:8px;position:relative;overflow:hidden;background:var(--indigo);box-shadow:0 20px 50px -20px rgba(106,88,253,.5)}
-.mock--new .m-vis img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.92) contrast(1.05)}
-.mock--new .m-vis::after{content:'';position:absolute;inset:0;background:linear-gradient(180deg,rgba(29,25,70,.24),rgba(8,7,15,.6))}
-.mock--new .m-vcap{position:absolute;left:.9em;bottom:.85em;z-index:2;font-size:.9em;letter-spacing:-.01em}
-.mock--new .m-vcap b{display:block;font-weight:500}
-.mock--new .m-vcap span{color:rgba(255,255,255,.62)}
-.mock--new .m-stats{display:flex;gap:1.6em;border-top:1px solid var(--line-d-soft);padding-top:.85em}
-.mock--new .m-stat b{display:block;font-size:1.7em;font-weight:500;letter-spacing:-.04em;line-height:1}
-.mock--new .m-stat span{font-size:.86em;color:var(--tx-light-faint)}
-
-/* ============================================================
    SELECTED WORK
    ============================================================ */
 .work{background:var(--ink);color:var(--tx-light);padding-block:var(--sec-y)}
@@ -493,34 +349,6 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 [data-theme="dark"] .tag:hover,.ocard .tag:hover,.quote__card .tag:hover{border-color:var(--lav);color:var(--lav)}
 
 /* ============================================================
-   WHY BLOOM
-   ============================================================ */
-.why{background:var(--paper);padding-block:var(--sec-y)}
-.why h2{max-width:9ch}
-.why h2 .em{color:var(--violet)}
-.why__grid{display:grid;grid-template-columns:1fr;gap:clamp(2.5rem,5vw,5rem);align-items:start;margin-top:clamp(2.5rem,5vw,4.5rem)}
-.why__list{display:grid;gap:clamp(1.4rem,2.6vw,2.2rem)}
-.why__list li{border-top:1px solid var(--line);padding-top:1.1rem;font-size:clamp(1.1rem,1.7vw,1.5rem);line-height:1.25;letter-spacing:-.025em;font-weight:500;max-width:34ch}
-.why__list li em{display:block;font-family:var(--font-sans);font-style:normal;font-size:var(--fs-meta);letter-spacing:.16em;text-transform:uppercase;color:var(--tx-dark-faint);margin-bottom:.7rem;font-weight:500}
-
-/* ============================================================
-   INDUSTRIES — hover reveal
-   ============================================================ */
-.ind{background:var(--ink);color:var(--tx-light);padding-block:var(--sec-y);position:relative;overflow:hidden}
-.ind h2{max-width:16ch}
-.ind h2 .em{color:var(--lav)}
-.ind__list{margin-top:clamp(2.5rem,5vw,4rem);border-top:1px solid var(--line-d-soft);position:relative;z-index:3}
-.ind__row{border-bottom:1px solid var(--line-d-soft);display:flex;align-items:baseline;justify-content:space-between;gap:1.5rem;padding-block:clamp(.7rem,1.5vw,1.15rem);cursor:pointer;transition:opacity .45s var(--ease)}
-.ind__name{font-size:clamp(1.6rem,4.4vw,3.6rem);line-height:1.06;letter-spacing:-.04em;font-weight:500;transition:transform .6s var(--ease),color .45s var(--ease)}
-.ind__n{font-size:var(--fs-meta);color:var(--tx-light-faint);letter-spacing:.1em;flex:none}
-.ind__list.hovering .ind__row{opacity:.32}
-.ind__list.hovering .ind__row.on{opacity:1}
-.ind__row.on .ind__name{transform:translateX(clamp(8px,1.4vw,22px));color:var(--lav)}
-.ind__peek{position:absolute;top:0;left:0;z-index:2;width:clamp(180px,17vw,270px);aspect-ratio:3/4;border-radius:10px;overflow:hidden;pointer-events:none;opacity:0;transform:translate(-50%,-50%) scale(.9);will-change:transform,opacity;box-shadow:0 30px 70px -24px rgba(0,0,0,.75)}
-.ind__peek img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:0;transition:opacity .45s var(--ease)}
-.ind__peek img.on{opacity:1}
-
-/* ============================================================
    TESTIMONIAL
    ============================================================ */
 .quote{background:var(--paper);padding-block:var(--sec-y)}
@@ -529,7 +357,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 .quote__slide{position:relative;z-index:2;display:none}
 .quote__slide.on{display:block}
 .quote__mark{font-family:var(--font-serif);font-size:clamp(1.1rem,1.7vw,1.45rem);letter-spacing:.14em;text-transform:uppercase;color:var(--lav);font-weight:500}
-.quote__card blockquote{font-size:clamp(1.25rem,2.7vw,2.35rem);line-height:1.22;letter-spacing:-.03em;font-weight:500;margin:clamp(1.2rem,2.4vw,2rem) 0;max-width:26ch;text-wrap:balance}
+.quote__card blockquote{font-size:clamp(1.2rem,2.3vw,2.05rem);line-height:1.24;letter-spacing:-.03em;font-weight:500;margin:clamp(1.2rem,2.4vw,2rem) 0;max-width:34ch;text-wrap:balance}
 .quote__who{display:flex;align-items:center;gap:.85rem}
 .quote__rule{width:2px;height:38px;flex:none;border-radius:2px;background:linear-gradient(var(--lav),rgba(196,183,253,.15))}
 .quote__who b{display:block;font-weight:500;font-size:var(--fs-body)}
@@ -575,19 +403,11 @@ body.menu-open .menu__links a{opacity:1;transform:none}
    RESPONSIVE — composition changes, not shrinking
    ============================================================ */
 @media (min-width:760px){
-  .problem__grid{grid-template-columns:1fr 1.05fr;gap:clamp(2.5rem,5vw,5rem)}
-  .statement__grid{grid-template-columns:1.25fr .75fr;align-items:end}
-  .ocard{grid-template-columns:1.05fr .95fr}
-  .ocard__media{min-height:100%}
-  .why__grid{grid-template-columns:.9fr 1.1fr}
   .svc__inner{grid-template-columns:1fr 1fr;padding-left:calc(.62em + clamp(.9rem,2vw,2rem))}
   .foot__grid{grid-template-columns:repeat(4,1fr)}
   .foot__cta{grid-column:auto}
-  .approach__prog{display:flex}
 }
 @media (min-width:1000px){
-  .approach__grid{grid-template-columns:.85fr 1.15fr}
-  .approach__sticky{position:sticky;top:22vh}
   .work__grid{gap:clamp(2rem,3.4vw,3.6rem) clamp(1.2rem,2.2vw,2.2rem)}
   .pj--lg{grid-column:span 7}
   .pj--sm{grid-column:span 5}
@@ -597,24 +417,12 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 }
 @media (max-width:999px){
   .pj{grid-column:span 12}
-  .ind__peek{display:none}
 }
 @media (max-width:759px){
   .nav__links{display:none}
   .nav__cta .btn{display:none}
   .burger{display:grid}
   .hero{min-height:auto;padding-top:clamp(5.4rem,19vw,6.8rem)}
-  .ocard{top:auto;position:relative;min-height:0}
-  .ocard__media{aspect-ratio:16/11}
-  .ba__stage{aspect-ratio:4/5}
-  /* stack the premium mock so its content still fills the revealed half */
-  .mock--new .m-hero{grid-template-columns:1fr;grid-template-rows:auto auto;gap:.85em;padding-block:.9em;align-content:start}
-  .mock--new .m-vis{aspect-ratio:16/9;height:auto}
-  .mock--new .m-h{font-size:2.3em}
-  .mock--new .m-sub{display:none}
-  .mock--new .m-stats .m-stat:nth-child(3){display:none}
-  .mock--old .m-cols{grid-template-columns:1fr}
-  .mock--old .m-box{display:none}
   .quote__card{min-height:0;padding-bottom:clamp(3.4rem,9vw,4.4rem)}
   .foot__logo{width:100%}
 }
@@ -644,9 +452,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
     <nav class="nav__links" aria-label="Primary">
       <a href="#work">Work</a>
       <a href="#services">Services</a>
-      <a href="#approach">Approach</a>
-      <a href="#about">About</a>
-      <a href="#insights">Insights</a>
+      <a href="#testimonials">Testimonials</a>
       <a href="#contact">Contact</a>
     </nav>
     <div class="nav__cta">
@@ -660,9 +466,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
   <nav class="menu__links" aria-label="Mobile">
     <a href="#work">Work</a>
     <a href="#services">Services</a>
-    <a href="#approach">Approach</a>
-    <a href="#about">About</a>
-    <a href="#insights">Insights</a>
+    <a href="#testimonials">Testimonials</a>
     <a href="#contact">Contact</a>
   </nav>
   <div class="menu__foot">
@@ -695,293 +499,12 @@ body.menu-open .menu__links a{opacity:1;transform:none}
   </div>
 
   <div class="hero__in">
-    <div class="hero__logos" id="heroLogos" aria-label="Selected clients"></div>
+    <div class="hero__logos" id="heroLogos" aria-label="Selected projects"></div>
   </div>
 </section>
 
 <!-- ============================================================
-     2. BRAND STATEMENT
-     ============================================================ -->
-<section class="statement" data-theme="dark" id="about">
-  <div class="statement__glow"></div>
-  <div class="wrap statement__grid">
-    <h2 class="mega">
-      <span class="rv"><span>Good businesses</span></span>
-      <span class="rv"><span>deserve <em class="em">better</em></span></span>
-      <span class="rv"><span>digital experiences.</span></span>
-    </h2>
-    <div class="statement__aside">
-      <p class="lead rv-up">Bloom helps established businesses turn outdated websites, unclear messaging and inconsistent visual identities into digital experiences built to earn trust and support growth.</p>
-      <a class="dotlink rv-up" href="#approach"><i></i><span>How we work</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     3. THE PROBLEM
-     ============================================================ -->
-<section class="problem" data-theme="light">
-  <div class="wrap">
-    <h2 class="h2 sec-head__t" style="max-width:19ch">
-      <span class="rv"><span>Your business isn&rsquo;t the problem.</span></span>
-      <span class="rv"><span>Your digital presence <em class="em">might be.</em></span></span>
-    </h2>
-    <div class="problem__grid" style="margin-top:clamp(2.5rem,5vw,4.5rem)">
-      <div class="problem__media" data-parallax>
-        <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?w=1100&q=80&auto=format&fit=crop" alt="Automotive assembly line in an established manufacturing plant" loading="lazy" />
-        <div class="problem__tag"><span class="chip">Established since 1994</span><span class="chip">Website from 2011</span></div>
-      </div>
-      <ul class="problem__list">
-        <li class="rv-up"><span class="n">01</span> You&rsquo;ve built the business.</li>
-        <li class="rv-up"><span class="n">02</span> You&rsquo;ve earned the expertise.</li>
-        <li class="rv-up"><span class="n">03</span> You&rsquo;ve built the reputation.</li>
-        <li class="rv-up"><span class="n">04</span> But your website still looks like it was built years ago.</li>
-        <li class="rv-up is-turn"><span class="n">→</span> That&rsquo;s where Bloom comes in.</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     4. TRUST / CLIENT PROOF
-     ============================================================ -->
-<section class="trust" data-theme="light">
-  <div class="wrap trust__meta">
-    <span class="eyebrow">Selected clients &amp; industries</span>
-    <span class="eyebrow">Trusted by established operators</span>
-  </div>
-  <div class="marquee" id="marquee">
-    <div class="marquee__track" id="mkTrack"></div>
-  </div>
-  <div class="wrap" style="margin-top:clamp(2rem,3.5vw,3rem)">
-    <hr class="rule" />
-    <div style="display:flex;gap:2.5rem;flex-wrap:wrap;justify-content:space-between;padding-top:1.3rem">
-      <span class="eyebrow">Manufacturing · Energy · Logistics · Engineering · Healthcare · Finance</span>
-      <a class="dotlink" href="#work"><i></i><span>Selected work</span></a>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     5. WHAT BLOOM DOES — sticky stacking cards
-     ============================================================ -->
-<section class="offer" data-theme="light">
-  <div class="wrap">
-    <div class="sec-head offer__head">
-      <h2 class="h2 sec-head__t">
-        <span class="rv"><span>We make established businesses</span></span>
-        <span class="rv"><span>look as good online as</span></span>
-        <span class="rv"><span>they are <em class="em">offline.</em></span></span>
-      </h2>
-      <span class="eyebrow rv-up">What Bloom does</span>
-    </div>
-
-    <div class="stack" id="stack">
-      <article class="ocard">
-        <div class="ocard__body">
-          <div>
-            <div class="ocard__num">01</div>
-            <h3 style="margin-top:1.2rem">Digital Experiences</h3>
-            <p>Websites and digital products designed to make complex businesses easier to understand and easier to trust.</p>
-          </div>
-          <div class="ocard__foot">
-            <div class="ocard__tags"><span class="tag">Websites</span><span class="tag">Digital products</span><span class="tag">Platforms</span></div>
-            <a class="dotlink" href="#services"><i></i><span>Explore</span></a>
-          </div>
-        </div>
-        <div class="ocard__media" data-parallax>
-          <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=1100&q=80&auto=format&fit=crop" alt="Engineers reviewing systems in a modern data facility" loading="lazy" />
-        </div>
-      </article>
-
-      <article class="ocard">
-        <div class="ocard__body">
-          <div>
-            <div class="ocard__num">02</div>
-            <h3 style="margin-top:1.2rem">Brand &amp; Visual Systems</h3>
-            <p>Visual identities and marketing systems that make the business feel consistent, credible and memorable.</p>
-          </div>
-          <div class="ocard__foot">
-            <div class="ocard__tags"><span class="tag">Identity</span><span class="tag">Design systems</span><span class="tag">Collateral</span></div>
-            <a class="dotlink" href="#services"><i></i><span>Explore</span></a>
-          </div>
-        </div>
-        <div class="ocard__media" data-parallax>
-          <img src="https://images.unsplash.com/photo-1493397212122-2b85dda8106b?w=1100&q=80&auto=format&fit=crop" alt="Architectural facade with a precise repeating structure" loading="lazy" />
-        </div>
-      </article>
-
-      <article class="ocard">
-        <div class="ocard__body">
-          <div>
-            <div class="ocard__num">03</div>
-            <h3 style="margin-top:1.2rem">Growth Design</h3>
-            <p>Landing pages, campaigns and marketing experiences designed to support business development and sales.</p>
-          </div>
-          <div class="ocard__foot">
-            <div class="ocard__tags"><span class="tag">Landing pages</span><span class="tag">Campaigns</span><span class="tag">Sales enablement</span></div>
-            <a class="dotlink" href="#services"><i></i><span>Explore</span></a>
-          </div>
-        </div>
-        <div class="ocard__media" data-parallax>
-          <img src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?w=1100&q=80&auto=format&fit=crop" alt="Precision electronics assembly, close detail" loading="lazy" />
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     6. APPROACH — editorial timeline
-     ============================================================ -->
-<section class="approach" id="approach" data-theme="dark">
-  <div class="wrap approach__grid">
-    <div class="approach__sticky">
-      <h2 class="h2">
-        <span class="rv"><span>From outdated</span></span>
-        <span class="rv"><span>to <em class="em">undeniable.</em></span></span>
-      </h2>
-      <p class="lead rv-up" style="margin-top:1.4rem;max-width:34ch">A clear, four-stage process. No layers, no handoffs, no guesswork.</p>
-      <ul class="approach__prog" id="prog">
-        <li data-i="0"><span class="ln"></span> Understand</li>
-        <li data-i="1"><span class="ln"></span> Define</li>
-        <li data-i="2"><span class="ln"></span> Design</li>
-        <li data-i="3"><span class="ln"></span> Launch</li>
-      </ul>
-    </div>
-
-    <div class="steps" id="steps">
-      <article class="step rv-up" data-i="0">
-        <div class="step__n">01</div>
-        <div>
-          <h3>Understand</h3>
-          <p>We learn the business, audience, positioning and commercial goals — before a single pixel is drawn.</p>
-          <div class="step__meta"><span class="tag">Stakeholder interviews</span><span class="tag">Market review</span></div>
-        </div>
-      </article>
-      <article class="step rv-up" data-i="1">
-        <div class="step__n">02</div>
-        <div>
-          <h3>Define</h3>
-          <p>We clarify the message, structure and experience, so the value of the business is obvious within seconds.</p>
-          <div class="step__meta"><span class="tag">Messaging</span><span class="tag">Architecture</span></div>
-        </div>
-      </article>
-      <article class="step rv-up" data-i="2">
-        <div class="step__n">03</div>
-        <div>
-          <h3>Design</h3>
-          <p>We create the visual system and digital experience — art-directed, consistent and built to scale.</p>
-          <div class="step__meta"><span class="tag">Visual system</span><span class="tag">Interface design</span></div>
-        </div>
-      </article>
-      <article class="step rv-up" data-i="3">
-        <div class="step__n">04</div>
-        <div>
-          <h3>Launch</h3>
-          <p>We turn the design into a polished, high-performing experience, then measure how it supports sales.</p>
-          <div class="step__meta"><span class="tag">Build</span><span class="tag">Performance</span><span class="tag">Handover</span></div>
-        </div>
-      </article>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     7. BEFORE / AFTER
-     ============================================================ -->
-<section class="ba" data-theme="light">
-  <div class="wrap">
-    <div class="sec-head">
-      <h2 class="h2 sec-head__t">
-        <span class="rv"><span>The same business.</span></span>
-        <span class="rv"><span>A different <em class="em">impression.</em></span></span>
-      </h2>
-      <p class="lead rv-up" style="max-width:34ch">Drag to see the gap between what a company is worth and what its website says it&rsquo;s worth.</p>
-    </div>
-
-    <div class="ba__stage" id="ba" style="--split:50%">
-      <span class="ba__label ba__label--b">Before</span>
-
-      <!-- BEFORE -->
-      <div class="ba__side">
-        <div class="mock mock--old">
-          <div class="m-top">
-            <div class="m-logo">NORTHRIDGE INDUSTRIAL</div>
-            <div class="m-nav"><span>Home</span><span>About Us</span><span>Products</span><span>Contact Us</span></div>
-          </div>
-          <div class="m-band">Quality Solutions Since 1994 !</div>
-          <div class="m-cols">
-            <div>
-              <div class="m-h">Welcome To Our Website</div>
-              <div class="m-p"><span></span><span></span><span></span><span></span><span></span></div>
-              <div class="m-btn">Click Here To Learn More</div>
-            </div>
-            <div class="m-box">
-              <div class="m-img">[ image ]</div>
-              <div class="m-h" style="font-size:1.1em">Latest News</div>
-              <div class="m-p"><span></span><span></span><span></span></div>
-            </div>
-          </div>
-          <div class="m-strip"><i></i><i></i><i></i><i></i><i></i></div>
-          <div class="m-cols" style="grid-template-columns:1fr 1fr 1fr">
-            <div><div class="m-h" style="font-size:1.15em">Our Products</div><div class="m-p"><span></span><span></span><span></span><span></span></div></div>
-            <div><div class="m-h" style="font-size:1.15em">Quality Assurance</div><div class="m-p"><span></span><span></span><span></span></div></div>
-            <div><div class="m-h" style="font-size:1.15em">Contact Us</div><div class="m-p"><span></span><span></span><span></span></div></div>
-          </div>
-          <div class="m-foot"><span>Copyright 1994-2011 Northridge Industrial Ltd.</span><span>Site by WebWorks</span></div>
-        </div>
-      </div>
-
-      <!-- AFTER -->
-      <div class="ba__side ba__after">
-        <div class="mock mock--new">
-          <div class="m-top">
-            <div class="m-logo">NORTHRIDGE<b>.</b></div>
-            <div class="m-nav"><span>Capabilities</span><span>Sectors</span><span>Facilities</span><span>Contact</span></div>
-            <div class="m-pill">Request a quote</div>
-          </div>
-          <div class="m-hero">
-            <div class="m-vis">
-              <img src="https://images.unsplash.com/photo-1567789884554-0b844b597180?w=1200&q=80&auto=format&fit=crop" alt="" loading="lazy" />
-              <div class="m-vcap"><b>Cell 04 — 5-axis machining</b><span>Sheffield facility</span></div>
-            </div>
-            <div>
-              <div class="m-eyebrow">Precision manufacturing — since 1994</div>
-              <div class="m-h">Engineered to<br />the <em>tolerance</em><br />others quote.</div>
-              <div class="m-sub">Three decades of precision components for energy, rail and defence supply chains.</div>
-              <div class="m-acts"><div class="m-pill">Start a project</div><div class="m-ghost">View capabilities</div></div>
-            </div>
-          </div>
-          <div class="m-stats">
-            <div class="m-stat"><b>31</b><span>Years operating</span></div>
-            <div class="m-stat"><b>±0.01mm</b><span>Machining tolerance</span></div>
-            <div class="m-stat"><b>ISO 9001</b><span>Certified since 2003</span></div>
-          </div>
-        </div>
-      </div>
-
-      <span class="ba__label ba__label--a">After</span>
-      <div class="ba__handle" id="baHandle">
-        <div class="ba__grip">
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6 3 12l6 6M15 6l6 6-6 6"/></svg>
-        </div>
-      </div>
-    </div>
-
-    <div class="ba__note">
-      <ul>
-        <li>Outdated website</li><li>Weak visual hierarchy</li><li>Confusing messaging</li><li>Inconsistent branding</li>
-      </ul>
-      <ul class="good">
-        <li>Premium interface</li><li>Clear positioning</li><li>Strong visual hierarchy</li><li>Consistent visual system</li><li>Stronger credibility</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     8. SELECTED WORK
+     2. SELECTED WORK
      ============================================================ -->
 <section class="work" id="work" data-theme="dark">
   <div class="wrap">
@@ -1000,7 +523,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 </section>
 
 <!-- ============================================================
-     9. SERVICES
+     3. SERVICES
      ============================================================ -->
 <section class="services" id="services" data-theme="light">
   <div class="wrap">
@@ -1016,50 +539,23 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 </section>
 
 <!-- ============================================================
-     10. WHY BLOOM
+     4. TESTIMONIALS
      ============================================================ -->
-<section class="why" data-theme="light">
+<section class="quote" id="testimonials" data-theme="light">
   <div class="wrap">
-    <h2 class="mega">
-      <span class="rv"><span>Not another</span></span>
-      <span class="rv"><span><em class="em">agency.</em></span></span>
-    </h2>
-    <div class="why__grid">
-      <p class="lead rv-up" style="font-size:clamp(1.15rem,1.9vw,1.7rem);color:var(--tx-dark);letter-spacing:-.025em;line-height:1.3;max-width:20ch">Bloom is deliberately small.</p>
-      <ul class="why__list">
-        <li class="rv-up"><em>Direct</em>You work directly with the people designing the experience.</li>
-        <li class="rv-up"><em>Commercial</em>Every decision is connected to the business.</li>
-        <li class="rv-up"><em>Complete</em>We care about how it looks, how it works and what it helps you achieve.</li>
-      </ul>
+    <div class="sec-head">
+      <h2 class="h2 sec-head__t">
+        <span class="rv"><span>What clients</span></span>
+        <span class="rv"><span>say about the <em class="em">work.</em></span></span>
+      </h2>
+      <span class="eyebrow rv-up">Testimonials</span>
     </div>
-  </div>
-</section>
-
-<!-- ============================================================
-     11. INDUSTRIES
-     ============================================================ -->
-<section class="ind" data-theme="dark">
-  <div class="wrap">
-    <h2 class="h2">
-      <span class="rv"><span>We make complex businesses</span></span>
-      <span class="rv"><span>easier to <em class="em">understand.</em></span></span>
-    </h2>
-    <div class="ind__list" id="indList"></div>
-  </div>
-  <div class="ind__peek" id="indPeek"></div>
-</section>
-
-<!-- ============================================================
-     12. TESTIMONIAL
-     ============================================================ -->
-<section class="quote" id="insights" data-theme="light">
-  <div class="wrap">
     <div class="quote__card" id="quoteCard"></div>
   </div>
 </section>
 
 <!-- ============================================================
-     13. FINAL CTA — the collage returns
+     5. CONTACT — the collage returns
      ============================================================ -->
 <section class="cta" id="contact" data-theme="dark">
   <div class="cta__deck" id="ctaDeck" aria-hidden="true"></div>
@@ -1079,7 +575,7 @@ body.menu-open .menu__links a{opacity:1;transform:none}
 </main>
 
 <!-- ============================================================
-     14. FOOTER
+     FOOTER
      ============================================================ -->
 <footer class="foot" data-theme="dark">
   <div class="wrap">
@@ -1087,11 +583,11 @@ body.menu-open .menu__links a{opacity:1;transform:none}
     <div class="foot__grid">
       <div class="foot__col">
         <h4>Studio</h4>
-        <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li><li><a href="#approach">Approach</a></li></ul>
+        <ul><li><a href="#work">Work</a></li><li><a href="#services">Services</a></li></ul>
       </div>
       <div class="foot__col">
         <h4>More</h4>
-        <ul><li><a href="#about">About</a></li><li><a href="#insights">Insights</a></li><li><a href="#contact">Contact</a></li></ul>
+        <ul><li><a href="#testimonials">Testimonials</a></li><li><a href="#contact">Contact</a></li></ul>
       </div>
       <div class="foot__col">
         <h4>Social</h4>
@@ -1142,44 +638,12 @@ const SITE = {
      deck above, so the active project is echoed here. */
   heroClients: ['EWAVE', 'VO PHOTOGRAPHY', 'AUREVIA', 'MINDWELL', 'SWIFTCONNECT'],
 
-  /* Imagery for the closing CTA collage */
+  /* Imagery for the closing contact collage — your own work */
   heroImages: [
-    'photo-1567789884554-0b844b597180', // automotive assembly
-    'photo-1516937941344-00b4e0337589', // refinery
-    'photo-1509391366360-2e959784a276', // solar field
-    'photo-1578575437130-527eed3abbec', // truck fleet
-    'photo-1553413077-190dd305871c',    // warehouse aisle
-    'photo-1493397212122-2b85dda8106b', // facade texture
-    'photo-1503387762-592deb58ef4e',    // blueprint drafting
-    'photo-1573164713988-8665fc963095', // data centre
-    'photo-1587293852726-70cdb56c2866', // wind turbines
-    'photo-1554469384-e58fac16e23a',    // glass towers
-    'photo-1504917595217-d4dc5ebe6122', // welding sparks
-    'photo-1494412574643-ff11b0a5c1c3', // port cranes
-    'photo-1581092918056-0c4c3acd3789', // precision electronics
-    'photo-1541888946425-d81bb19240f5', // construction crew
-    'photo-1581094794329-c8112a89af12', // medical technology
-    'photo-1466611653911-95081537e5b7', // transmission lines
-    'photo-1487958449943-2429e8be8625', // white architecture
-    'photo-1590487988256-9ed24133863e', // container port
-    'photo-1519389950473-47ba0277781c', // engineering screens
-    'photo-1497215728101-856f4ea42174', // modern office
-    'photo-1565793298595-6a879b1d9492', // industrial machinery
-    'photo-1581093588401-fbb62a02f120', // lab technician
-    'photo-1486406146926-c627a92ad1ab', // dark towers
-    'photo-1581091226825-a6a2a5aee158'  // factory automation
-  ],
-
-  /* Client wall — replace with real client wordmarks / logo files */
-  clients: [
-    { name: 'NORTHRIDGE', style: '' },
-    { name: 'Vantar Energy', style: 'serif' },
-    { name: 'MERIDIAN LOGISTICS', style: 'wide' },
-    { name: 'Kellerman & Roe', style: 'serif' },
-    { name: 'AXIOM MEDICAL', style: '' },
-    { name: 'Brightwell', style: 'serif' },
-    { name: 'STRATA CAPITAL', style: 'wide' },
-    { name: 'Helix Engineering', style: '' }
+    'work/ewave.jpg', 'work/hero/vo-photography.jpg', 'work/aurevia.jpg',
+    'work/mindwell.jpg', 'work/snaplii.jpg', 'work/hero/ewave.jpg',
+    'work/wealthcome.jpg', 'work/washhub.jpg', 'work/hero/aurevia.jpg',
+    'work/swiftconnect.jpg', 'work/vo-photography.jpg'
   ],
 
   /* Selected work — real projects. src = local image in /work,
@@ -1220,35 +684,27 @@ const SITE = {
   ],
 
   services: [
-    { title: 'Digital Experiences',
-      desc: 'Websites and digital products designed to make complex businesses easier to understand and easier to trust.',
-      items: ['Website design', 'Website redesign', 'Landing pages', 'Digital platforms', 'Product interfaces'] },
-    { title: 'Brand & Visual Systems',
-      desc: 'Visual identities and marketing systems that make the business feel consistent, credible and memorable.',
-      items: ['Brand identity', 'Visual identity', 'Design systems', 'Marketing collateral', 'Presentation systems'] },
-    { title: 'Growth Design',
-      desc: 'Landing pages, campaigns and marketing experiences designed to support business development and sales.',
-      items: ['Campaign landing pages', 'Marketing websites', 'Conversion-focused redesigns', 'Sales enablement design'] }
+    { title: 'Websites',
+      desc: 'New websites, redesigns and landing pages that make your business easy to understand and easy to trust.',
+      items: ['Website design', 'Website redesign', 'Landing pages', 'Development'] },
+    { title: 'Product Design',
+      desc: 'Web and mobile apps that are clear to use, from first idea to a product people come back to.',
+      items: ['Web apps', 'Mobile apps', 'UI/UX improvement', 'Design engineering'] },
+    { title: 'Brand',
+      desc: 'A visual identity that looks the same everywhere your customers meet you.',
+      items: ['Brand identity', 'Visual systems', 'Marketing visuals'] }
   ],
 
-  industries: [
-    { name: 'Manufacturing', img: 'photo-1567789884554-0b844b597180' },
-    { name: 'Energy',        img: 'photo-1509391366360-2e959784a276' },
-    { name: 'Logistics',     img: 'photo-1494412574643-ff11b0a5c1c3' },
-    { name: 'Engineering',   img: 'photo-1503387762-592deb58ef4e' },
-    { name: 'Construction',  img: 'photo-1541888946425-d81bb19240f5' },
-    { name: 'Healthcare',    img: 'photo-1581094794329-c8112a89af12' },
-    { name: 'Finance',       img: 'photo-1611974789855-9c2a0a7236a3' },
-    { name: 'Legal',         img: 'photo-1589829545856-d10d557cf95f' },
-    { name: 'Real Estate',   img: 'photo-1554469384-e58fac16e23a' },
-    { name: 'Industrial Technology', img: 'photo-1573164713988-8665fc963095' }
-  ],
-
+  /* Real testimonials, quoted word for word (shortened to one excerpt each) */
   quotes: [
-    { logo: 'NORTHRIDGE', text: 'We had thirty years of credibility and a website that undid it in five seconds. Bloom closed that gap. Buyers now arrive already convinced.',
-      who: 'Managing Director', role: 'Precision Manufacturing' },
-    { logo: 'VANTAR', text: 'They understood the commercial side before they touched the design. Every decision had a reason we could explain to the board.',
-      who: 'Commercial Director', role: 'Renewable Energy' }
+    { logo: 'EWAVE', text: 'He was able to take complex fintech and stablecoin concepts and turn them into clear, intuitive user experiences.',
+      who: 'Oluwajuwon Yakubu', role: 'Co-Founder / CEO, Ewave' },
+    { logo: 'SWIFTCONNECT', text: 'The interface was clean, easy to understand, and well structured, making it simple for users to navigate the app without confusion.',
+      who: 'Olaoluwa Abiola', role: 'Founder, SwiftConnect' },
+    { logo: 'SYCAMORE.NG', text: 'Praise approaches problems with depth and originality, grounding his ideas in thorough research and articulating his decisions with clarity and confidence.',
+      who: 'Emmanuel (Olu) Adekuoroye', role: 'Product Manager, Sycamore.NG' },
+    { logo: 'RENI TECHNOLOGIES', text: 'We have worked together and I can attest to his ability to solve problems, ask quality questions and provide progressive perspectives to problems from a designers angle.',
+      who: 'Timothy Ayodele', role: 'Founder, Reni Technologies Ltd.' }
   ]
 };
 
@@ -1271,14 +727,6 @@ if (!reduced && window.Lenis) {
 /* ================================================================
    RENDER CONTENT
    ================================================================ */
-
-/* --- Client marquee --- */
-(() => {
-  const track = document.getElementById('mkTrack');
-  const build = () => SITE.clients.map(c =>
-    `<span class="mk ${c.style}">${c.name}</span>`).join('');
-  track.innerHTML = build() + build() + build();
-})();
 
 /* --- Work grid --- */
 (() => {
@@ -1342,62 +790,6 @@ if (!reduced && window.Lenis) {
     const first = items[0];
     first.querySelector('.svc__panel').style.height = first.querySelector('.svc__inner').offsetHeight + 'px';
   });
-})();
-
-/* --- Industries --- */
-(() => {
-  const list = document.getElementById('indList');
-  const peek = document.getElementById('indPeek');
-  list.innerHTML = SITE.industries.map((n, i) => `
-    <div class="ind__row" data-i="${i}">
-      <span class="ind__name">${n.name}</span>
-      <span class="ind__n">${String(i + 1).padStart(2, '0')}</span>
-    </div>`).join('');
-  peek.innerHTML = SITE.industries.map((n, i) =>
-    `<img src="${U(n.img, 520)}" alt="" loading="lazy" data-i="${i}" />`).join('');
-
-  const rows = [...list.querySelectorAll('.ind__row')];
-  const imgs = [...peek.querySelectorAll('img')];
-  let px = 0, py = 0, tx = 0, ty = 0, active = false;
-
-  const activate = (i, row) => {
-    rows.forEach(r => r.classList.toggle('on', r === row));
-    imgs.forEach(im => im.classList.toggle('on', +im.dataset.i === i));
-    list.classList.add('hovering');
-  };
-  const clear = () => {
-    rows.forEach(r => r.classList.remove('on'));
-    list.classList.remove('hovering');
-    active = false;
-    gsap.to(peek, { opacity: 0, scale: 0.9, duration: 0.4, ease: 'power3.out' });
-  };
-
-  rows.forEach((row, i) => {
-    const on = (e) => {
-      activate(i, row);
-      if (isTouch) return;
-      if (!active) {
-        active = true;
-        const r = peek.parentElement.getBoundingClientRect();
-        px = tx = e.clientX - r.left; py = ty = e.clientY - r.top;
-        gsap.set(peek, { x: px, y: py });
-        gsap.to(peek, { opacity: 1, scale: 1, duration: 0.55, ease: 'power3.out' });
-      }
-    };
-    row.addEventListener('mouseenter', on);
-    row.addEventListener('click', (e) => { if (isTouch) activate(i, row); });
-  });
-  list.addEventListener('mouseleave', clear);
-  document.querySelector('.ind').addEventListener('mousemove', (e) => {
-    const r = peek.parentElement.getBoundingClientRect();
-    tx = e.clientX - r.left; ty = e.clientY - r.top;
-  });
-  if (!isTouch && !reduced) {
-    gsap.ticker.add(() => {
-      px += (tx - px) * 0.12; py += (ty - py) * 0.12;
-      gsap.set(peek, { x: px, y: py });
-    });
-  }
 })();
 
 /* --- Testimonials --- */
@@ -1648,13 +1040,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
     });
   });
 
-  // grouped stagger for the problem list
-  gsap.utils.toArray('.problem__list li').forEach((el, i) => {
-    gsap.to(el, {
-      opacity: 1, y: 0, duration: 0.85, ease: 'power3.out', delay: i * 0.07,
-      scrollTrigger: { trigger: '.problem__list', start: 'top 82%' }
-    });
-  });
 })();
 
 /* ---------- Image parallax ---------- */
@@ -1666,92 +1051,6 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
       scrollTrigger: { trigger: img.parentElement, start: 'top bottom', end: 'bottom top', scrub: true }
     });
   });
-})();
-
-/* ---------- Sticky stacking offer cards ---------- */
-(() => {
-  if (reduced || window.matchMedia('(max-width:759px)').matches) return;
-  const cards = gsap.utils.toArray('.ocard');
-  cards.forEach((card, i) => {
-    if (i === cards.length - 1) return;
-    gsap.to(card, {
-      scale: 0.94, opacity: 0.45, ease: 'none',
-      scrollTrigger: { trigger: cards[i + 1], start: 'top bottom', end: 'top center', scrub: true }
-    });
-  });
-})();
-
-/* ---------- Approach: active stage ---------- */
-(() => {
-  const steps = gsap.utils.toArray('.step');
-  const prog = [...document.querySelectorAll('#prog li')];
-  const setActive = (i) => {
-    steps.forEach((s, j) => s.classList.toggle('on', j === i));
-    prog.forEach((p, j) => p.classList.toggle('on', j === i));
-  };
-  setActive(0);
-  steps.forEach((s, i) => {
-    ScrollTrigger.create({
-      trigger: s, start: 'top 62%', end: 'bottom 42%',
-      onEnter: () => setActive(i), onEnterBack: () => setActive(i)
-    });
-  });
-})();
-
-/* ---------- Marquee ---------- */
-(() => {
-  const track = document.getElementById('mkTrack');
-  if (!track || reduced) return;
-  const loop = gsap.to(track, {
-    xPercent: -33.333, duration: 34, ease: 'none', repeat: -1
-  });
-  // scroll velocity nudges the speed
-  ScrollTrigger.create({
-    onUpdate: (self) => {
-      const v = gsap.utils.clamp(-3, 3, self.getVelocity() / 320);
-      gsap.to(loop, { timeScale: 1 + Math.abs(v) * 0.5, duration: 0.4, overwrite: true });
-    }
-  });
-})();
-
-/* ================================================================
-   BEFORE / AFTER — draggable reveal
-   ================================================================ */
-(() => {
-  const stage = document.getElementById('ba');
-  if (!stage) return;
-  let dragging = false;
-  // narrower screens get a smaller default split so the premium half still reads
-  const rest = window.matchMedia('(max-width:759px)').matches ? 42 : 50;
-  stage.style.setProperty('--split', rest + '%');
-
-  const set = (clientX) => {
-    const r = stage.getBoundingClientRect();
-    const pct = gsap.utils.clamp(2, 98, ((clientX - r.left) / r.width) * 100);
-    stage.style.setProperty('--split', pct + '%');
-  };
-
-  const down = (e) => { dragging = true; if (lenis) lenis.stop(); set(e.touches ? e.touches[0].clientX : e.clientX); };
-  const move = (e) => { if (!dragging) return; set(e.touches ? e.touches[0].clientX : e.clientX); };
-  const up = () => { dragging = false; if (lenis) lenis.start(); };
-
-  stage.addEventListener('mousedown', down);
-  stage.addEventListener('touchstart', down, { passive: true });
-  window.addEventListener('mousemove', move);
-  window.addEventListener('touchmove', move, { passive: true });
-  window.addEventListener('mouseup', up);
-  window.addEventListener('touchend', up);
-  // hover-to-scrub on desktop feels immediate without a click
-  stage.addEventListener('mousemove', (e) => { if (!dragging) set(e.clientX); });
-
-  // opening gesture so the interaction is discoverable
-  if (!reduced) {
-    ScrollTrigger.create({
-      trigger: stage, start: 'top 74%', once: true,
-      onEnter: () => gsap.fromTo(stage, { '--split': '82%' },
-        { '--split': rest + '%', duration: 1.7, ease: 'power3.inOut' })
-    });
-  }
 })();
 
 /* ================================================================
@@ -1767,7 +1066,7 @@ document.querySelectorAll('a[href^="#"]').forEach(a => {
   const cards = picks.map((id, i) => {
     const el = document.createElement('div');
     el.className = 'dk';
-    el.innerHTML = `<img src="${U(id, 460)}" alt="" loading="lazy" />`;
+    el.innerHTML = `<img src="${id.startsWith('work/') ? id : U(id, 460)}" alt="" loading="lazy" />`;
     deck.appendChild(el);
     const t = (i / (picks.length - 1)) - 0.5;      // -0.5 … 0.5
     return {
