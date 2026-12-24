@@ -236,7 +236,7 @@ const ext = (u) => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : '';
 on('ticker', el => el.innerHTML = SITE.ticker.map((t, i) => `<span class="${i === 0 ? 'on' : ''}">${esc(t)}</span>`).join(''));
 
 $('slides') && ($('slides').innerHTML = SITE.projects.map((p, i) =>
-  `<div class="slide${i === 0 ? ' on' : ''}"><img src="${esc(p.src)}" alt="${esc(p.name)} project" ${i > 1 ? 'loading="lazy"' : ''} /></div>`).join(''));
+  `<div class="slide${i === 0 ? ' on' : ''}"><img src="${esc(p.src)}" alt="${esc(p.name)} project" decoding="async" ${i === 0 ? 'fetchpriority="high"' : ''} /></div>`).join(''));
 
 $('grid').innerHTML = LIST.map(p => `
   <a class="pj" href="${esc(p.url)}"${ext(p.url)} data-tags="${esc(p.tags.join(' '))}">
@@ -325,7 +325,12 @@ const show = (i) => {
   if (/^https?:/.test(p.url)) { reelName.target = '_blank'; reelName.rel = 'noopener'; }
   else { reelName.removeAttribute('target'); reelName.removeAttribute('rel'); }
 };
-const run = () => { clearInterval(timer); if (playing) timer = setInterval(() => show((si + 1) % slides.length), 3600); };
+/* only move on to a project whose picture has arrived, so the colour and the picture always change together */
+const ready = (i) => { const im = slides[i].querySelector('img'); return im.complete && im.naturalWidth > 0; };
+const next = () => {
+  for (let k = 1; k < slides.length; k++) { const i = (si + k) % slides.length; if (ready(i)) return show(i); }
+};
+const run = () => { clearInterval(timer); if (playing) timer = setInterval(next, 3600); };
 show(0);
 run();
 const playBtn = $('play');
@@ -435,7 +440,7 @@ if (reduced || !(window.gsap && window.ScrollTrigger)) {
   } else if ($('reel')) gsap.from('.reel', { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', delay: 0.25 });
 
   /* the showreel drifts a little slower than the page */
-  if ($('slides')) gsap.to('#slides', { yPercent: -7, ease: 'none', scrollTrigger: { trigger: '#reel', start: 'top 60%', end: 'bottom top', scrub: true } });
+  if ($('slides') && fine) gsap.to('#slides', { yPercent: -7, ease: 'none', scrollTrigger: { trigger: '#reel', start: 'top 60%', end: 'bottom top', scrub: true } });
 
   /* the statement lights up word by word as you scroll */
   if (lede) ScrollTrigger.create({
