@@ -24,7 +24,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Gloock&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="css/site.css" />
-<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) document.documentElement.classList.add('motion');</script>
+<script>if (!matchMedia('(prefers-reduced-motion: reduce)').matches) { document.documentElement.classList.add('motion'); setTimeout(() => document.documentElement.classList.remove('motion'), 3500); }</script>
 </head>
 <body data-page="home">
 
@@ -422,7 +422,7 @@ if (reduced || !(window.gsap && window.ScrollTrigger)) {
       .to(c, { yPercent: 0, duration: 0.75, ease: 'elastic.out(1, 0.38)' });
   };
   if (markChars.length) {
-    gsap.set(markChars, { yPercent: -118, transformOrigin: '50% 100%' });
+    gsap.set(markChars, { y: 0, yPercent: -118, opacity: 1, transformOrigin: '50% 100%' });
     const fontsReady = document.fonts && document.fonts.ready
       ? Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1500))]) : Promise.resolve();
     fontsReady.then(() => {
@@ -460,7 +460,7 @@ if (reduced || !(window.gsap && window.ScrollTrigger)) {
   });
   /* "Get in touch." lands the same way as the wordmark when it comes into view */
   if (ctaChars.length) {
-    gsap.set(ctaChars, { yPercent: -118, transformOrigin: '50% 100%' });
+    gsap.set(ctaChars, { y: 0, yPercent: -118, opacity: 1, transformOrigin: '50% 100%' });
     const tl = landChars(ctaChars, { step: 0.05, paused: true });
     ScrollTrigger.create({ trigger: '.cta', start: 'top 78%', once: true, onEnter: () => tl.play() });
   }

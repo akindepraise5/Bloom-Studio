@@ -200,7 +200,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
    ============================================================ */
 .mark{padding-top:.14em;margin-top:-.09em}
 .ch{display:inline-block;will-change:transform}
-.motion .mark .ch,.motion .cta__t .ch{transform:translateY(-118%)}
+.motion .mark .ch,.motion .cta__t .ch{opacity:0}
 .cta__t{overflow:hidden;padding-top:.12em;margin-top:-.12em;padding-bottom:.04em}
 .motion .cta__arw{transition:none}
 .cur{position:fixed;left:0;top:0;z-index:80;pointer-events:none}
