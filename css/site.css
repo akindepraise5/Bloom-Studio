@@ -194,3 +194,17 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 
 /* the home page name is set in Gloock, the closest free match to the Bloom logo's serif */
 .hero .mark{font-family:'Gloock','Instrument Serif',serif;font-stretch:normal;font-weight:400;text-transform:none;letter-spacing:-.045em;line-height:.9;padding-top:.02em;padding-bottom:.04em}
+
+/* ============================================================
+   Letters that land, the pointer circle, magnetic buttons
+   ============================================================ */
+.mark{padding-top:.14em;margin-top:-.09em}
+.ch{display:inline-block;will-change:transform}
+.motion .mark .ch,.motion .cta__t .ch{transform:translateY(-118%)}
+.cta__t{overflow:hidden;padding-top:.12em;margin-top:-.12em;padding-bottom:.04em}
+.motion .cta__arw{transition:none}
+.cur{position:fixed;left:0;top:0;z-index:80;pointer-events:none}
+.cur i{position:absolute;left:-44px;top:-44px;width:88px;height:88px;border-radius:50%;background:var(--ink);color:#fff;display:grid;place-items:center;font:500 12px/1 var(--sans);font-style:normal;letter-spacing:.08em;text-transform:uppercase;transform:scale(0);transition:transform .45s cubic-bezier(.34,1.56,.64,1)}
+.cur.on i{transform:scale(1)}
+@media (hover:hover) and (pointer:fine){.motion .pj{cursor:none}.motion .pj .pj__go{display:none}}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
