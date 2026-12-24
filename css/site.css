@@ -153,7 +153,7 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .foot li a{background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease)}
 .foot li a:hover{background-size:100% 1px}
 .foot__bottom{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-top:clamp(2.5rem,5vw,4rem);padding-top:1rem;border-top:1px solid var(--rule);color:var(--mute)}
-.foot__logo{height:22px;width:auto}
+.foot__logo{height:clamp(40px,4.4vw,56px);width:auto}
 
 /* ============================================================
    LAYOUT CHANGES
