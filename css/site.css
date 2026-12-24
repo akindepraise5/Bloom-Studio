@@ -191,3 +191,6 @@ a:focus-visible,button:focus-visible{outline:2px solid var(--violet);outline-off
 .whead__p{font-family:var(--serif);font-size:clamp(1.7rem,3vw,2.8rem);line-height:1.05;letter-spacing:-.01em;max-width:22ch}
 .whead__count{color:var(--mute);white-space:nowrap}
 @media (max-width:760px){.whead__row{flex-direction:column;align-items:flex-start}}
+
+/* the home page name is set in Gloock, the closest free match to the Bloom logo's serif */
+.hero .mark{font-family:'Gloock','Instrument Serif',serif;font-stretch:normal;font-weight:400;text-transform:none;letter-spacing:-.045em;line-height:.9;padding-top:.02em;padding-bottom:.04em}
